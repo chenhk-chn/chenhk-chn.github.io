@@ -27,7 +27,7 @@
       "hero.support": "扫描一次照片图库，把缺少位置的照片按拍摄时间分组，参考同一时段的照片建议地点，确认后批量写入。写入留有记录，随时可以恢复。",
       "hero.storeBtn": "在 App Store 查看",
       "hero.moreBtn": "了解工作方式",
-      "hero.meta": "Mac 版已在 App Store 上架 · iPhone 与 iPad 版即将推出",
+      "hero.meta": "已在 App Store 上架 · 适用于 Mac、iPhone 与 iPad",
 
       "ch1.eyebrow": "按时间分组 · 就近参考",
       "ch1.h1": "只处理缺位置的照片",
@@ -106,7 +106,7 @@
       "faq.q4": "会改动照片本身吗？",
       "faq.a4": "只写入位置，不改照片内容、拍摄时间与其他元数据，也不删除照片。没有 GPS 位置的视频同样可以补上位置。",
       "faq.q5": "支持哪些设备与系统版本？",
-      "faq.a5": "Placr 适用于 Mac、iPhone 与 iPad，需要 macOS 26、iOS 26 或 iPadOS 26。Mac 版已在 App Store 上架，iPhone 与 iPad 版即将推出；一笔购买在全平台通用。",
+      "faq.a5": "Placr 适用于 Mac、iPhone 与 iPad，需要 macOS 26、iOS 26 或 iPadOS 26。三端版本均已在 App Store 上架，一笔购买在全平台通用。",
       "faq.q6": "隐私政策、使用条款与技术支持在哪里查看？",
       "faq.a6": "你可以在本站查阅",
       "faq.privacy": "隐私政策",
@@ -133,15 +133,30 @@
       "foot.trademark": "Apple、Apple 标志、Mac、iPhone、iPad、iCloud 及 App Store 是 Apple Inc. 在美国及其他国家和地区的注册商标。",
       "foot.legal": "© 2026 Placr · 独立开发",
 
-      "alt.home": "Placr 在 Mac 与 iPhone 上的审阅界面",
+      "nav.menu": "打开或关闭导航菜单",
+      "bridge.aria": "位置补全原理：相机原片通过同一时段的参考照片匹配地点",
+      "bridge.camTag": "相机原片 · 缺 GPS",
+      "bridge.match": "同时间段匹配",
+      "bridge.refTag": "iPhone 参考 · 已带坐标",
+      "compare.noteBefore": "写入前：核对照片张数、地点与坐标，确认后才执行批量写入。",
+      "compare.noteAfter": "写入后：每批写入保留本地记录，可随时按批次一键恢复原状。",
+      "priv.b1t": "照片永不离机",
+      "priv.b1d": "原片、缩略图与文件名始终留在你的设备本地",
+      "priv.b2t": "无账号 · 无追踪",
+      "priv.b2d": "无需注册登录，不含广告 SDK 与第三方统计",
+      "priv.b3t": "私有 iCloud 同步",
+      "priv.b3d": "审阅进度与记录仅存入你本人的私有数据库",
+
+      "alt.home": "Placr 在 Mac、iPad 与 iPhone 上的审阅界面",
       "alt.review": "iPhone 上半屏特写：按月份审阅缺位置的照片",
       "alt.confirm": "iPhone 上半屏特写：为照片组确认候选地点",
       "alt.single": "iPhone 展示待写入批次的确认页面",
       "alt.before": "确认写入页面的示意图",
-      "alt.duo": "Placr 在 iPhone 与 Mac 上的更改位置界面",
+      "alt.after": "写入记录与恢复页面的示意图",
+      "alt.duo": "Placr 在 iPad 与 iPhone 上的更改位置界面",
       "alt.place": "更改位置面板示意",
       "alt.map": "地图选点示意",
-      "alt.sync": "iPhone 上半屏特写：iCloud 同步状态"
+      "alt.sync": "iPhone 上半屏特写：写入记录"
     },
 
     "zh-Hant": {
@@ -166,7 +181,7 @@
       "hero.support": "掃描一次照片圖庫，把缺少位置的照片依拍攝時間分組，參考同一時段的照片建議地點，確認後批次寫入。寫入留有記錄，隨時可以還原。",
       "hero.storeBtn": "在 App Store 檢視",
       "hero.moreBtn": "了解工作方式",
-      "hero.meta": "Mac 版已在 App Store 上架 · iPhone 與 iPad 版即將推出",
+      "hero.meta": "已在 App Store 上架 · 適用於 Mac、iPhone 與 iPad",
 
       "ch1.eyebrow": "依時間分組 · 就近參考",
       "ch1.h1": "只處理缺位置的照片",
@@ -245,7 +260,7 @@
       "faq.q4": "會改動照片本身嗎？",
       "faq.a4": "只寫入位置，不改照片內容、拍攝時間與其他元資料，也不刪除照片。沒有 GPS 位置的影片同樣可以補上位置。",
       "faq.q5": "支援哪些裝置與系統版本？",
-      "faq.a5": "Placr 適用於 Mac、iPhone 與 iPad，需要 macOS 26、iOS 26 或 iPadOS 26。Mac 版已在 App Store 上架，iPhone 與 iPad 版即將推出；一筆購買在全平台通用。",
+      "faq.a5": "Placr 適用於 Mac、iPhone 與 iPad，需要 macOS 26、iOS 26 或 iPadOS 26。三端版本均已在 App Store 上架，一筆購買在全平台通用。",
       "faq.q6": "隱私權政策、使用條款與技術支援在哪裡查看？",
       "faq.a6": "你可以在本站查閱",
       "faq.privacy": "隱私權政策",
@@ -272,15 +287,30 @@
       "foot.trademark": "Apple、Apple 標誌、Mac、iPhone、iPad、iCloud 及 App Store 是 Apple Inc. 在美國及其他國家和地區的註冊商標。",
       "foot.legal": "© 2026 Placr · 獨立開發",
 
-      "alt.home": "Placr 在 Mac 與 iPhone 上的審閱介面",
+      "nav.menu": "開啟或關閉導覽選單",
+      "bridge.aria": "位置補全原理：相機原片透過同一時段的參考照片配對地點",
+      "bridge.camTag": "相機原片 · 缺 GPS",
+      "bridge.match": "同時段配對",
+      "bridge.refTag": "iPhone 參考 · 已帶座標",
+      "compare.noteBefore": "寫入前：核對照片張數、地點與座標，確認後才執行批次寫入。",
+      "compare.noteAfter": "寫入後：每批寫入保留本機記錄，可隨時依批次一鍵還原。",
+      "priv.b1t": "照片永不離機",
+      "priv.b1d": "原圖、縮圖與檔名始終留在你的裝置本機",
+      "priv.b2t": "無帳號 · 無追蹤",
+      "priv.b2d": "無需註冊登入，不含廣告 SDK 與第三方統計",
+      "priv.b3t": "私有 iCloud 同步",
+      "priv.b3d": "審閱進度與記錄僅存入你本人的私有資料庫",
+
+      "alt.home": "Placr 在 Mac、iPad 與 iPhone 上的審閱介面",
       "alt.review": "iPhone 上半螢幕特寫：依月份審閱缺位置的照片",
       "alt.confirm": "iPhone 上半螢幕特寫：為照片群組確認候選地點",
       "alt.single": "iPhone 展示待寫入批次的確認頁面",
       "alt.before": "確認寫入頁面的示意圖",
-      "alt.duo": "Placr 在 iPhone 與 Mac 上的更改位置介面",
+      "alt.after": "寫入記錄與還原頁面的示意圖",
+      "alt.duo": "Placr 在 iPad 與 iPhone 上的更改位置介面",
       "alt.place": "更改位置面板示意",
       "alt.map": "地圖選點示意",
-      "alt.sync": "iPhone 上半螢幕特寫：iCloud 同步狀態"
+      "alt.sync": "iPhone 上半螢幕特寫：寫入記錄"
     },
 
     "zh-HK": {
@@ -305,7 +335,7 @@
       "hero.support": "掃描一次相片圖庫，把缺少位置的相片按拍攝時間分組，參考同一時段的相片建議地點，確認後批次寫入。寫入留有記錄，隨時可以還原。",
       "hero.storeBtn": "喺 App Store 檢視",
       "hero.moreBtn": "了解運作方式",
-      "hero.meta": "Mac 版已喺 App Store 上架 · iPhone 與 iPad 版即將推出",
+      "hero.meta": "已喺 App Store 上架 · 適用於 Mac、iPhone 同 iPad",
 
       "ch1.eyebrow": "按時間分組 · 就近參考",
       "ch1.h1": "只處理缺位置的相片",
@@ -384,7 +414,7 @@
       "faq.q4": "會改動相片本身嗎？",
       "faq.a4": "只寫入位置，唔改相片內容、拍攝時間同其他元資料，亦唔會刪除相片。冇 GPS 位置嘅影片同樣可以補返位置。",
       "faq.q5": "支援邊啲裝置同系統版本？",
-      "faq.a5": "Placr 適用於 Mac、iPhone 同 iPad，需要 macOS 26、iOS 26 或者 iPadOS 26。Mac 版已喺 App Store 上架，iPhone 同 iPad 版即將推出；一筆購買全平台通用。",
+      "faq.a5": "Placr 適用於 Mac、iPhone 同 iPad，需要 macOS 26、iOS 26 或者 iPadOS 26。Mac、iPhone 同 iPad 版本都已喺 App Store 上架，一筆購買全平台通用。",
       "faq.q6": "私隱政策、使用條款同技術支援喺邊度睇？",
       "faq.a6": "你可以喺本站查閱",
       "faq.privacy": "私隱政策",
@@ -411,15 +441,30 @@
       "foot.trademark": "Apple、Apple 標誌、Mac、iPhone、iPad、iCloud 及 App Store 是 Apple Inc. 在美國及其他國家和地區的註冊商標。",
       "foot.legal": "© 2026 Placr · 獨立開發",
 
-      "alt.home": "Placr 喺 Mac 同 iPhone 上嘅審閱介面",
+      "nav.menu": "開啟或關閉導覽選單",
+      "bridge.aria": "位置補全原理：相機原片透過同一時段嘅參考相片配對地點",
+      "bridge.camTag": "相機原片 · 缺 GPS",
+      "bridge.match": "同時段配對",
+      "bridge.refTag": "iPhone 參考 · 已帶座標",
+      "compare.noteBefore": "寫入前：核對相片張數、地點同座標，確認後先執行批次寫入。",
+      "compare.noteAfter": "寫入後：每批寫入保留本機記錄，可隨時按批次一鍵還原。",
+      "priv.b1t": "相片永不離機",
+      "priv.b1d": "原相、縮圖同檔名一直留喺你部裝置本機",
+      "priv.b2t": "無帳戶 · 無追蹤",
+      "priv.b2d": "唔使註冊登入，唔含廣告 SDK 同第三方統計",
+      "priv.b3t": "私有 iCloud 同步",
+      "priv.b3d": "審閱進度同記錄只存入你本人嘅私有資料庫",
+
+      "alt.home": "Placr 喺 Mac、iPad 同 iPhone 上嘅審閱介面",
       "alt.review": "iPhone 上半螢幕特寫：按月份審閱缺位置嘅相片",
       "alt.confirm": "iPhone 上半螢幕特寫：為相片群組確認候選地點",
       "alt.single": "iPhone 展示待寫入批次嘅確認頁面",
       "alt.before": "確認寫入頁面嘅示意圖",
-      "alt.duo": "Placr 喺 iPhone 同 Mac 上嘅更改位置介面",
+      "alt.after": "寫入記錄與還原頁面嘅示意圖",
+      "alt.duo": "Placr 喺 iPad 同 iPhone 上嘅更改位置介面",
       "alt.place": "更改位置面板示意",
       "alt.map": "地圖選點示意",
-      "alt.sync": "iPhone 上半螢幕特寫：iCloud 同步狀態"
+      "alt.sync": "iPhone 上半螢幕特寫：寫入記錄"
     },
 
     "ja": {
@@ -444,7 +489,7 @@
       "hero.support": "フォトライブラリを一度だけスキャンし、位置情報のない写真を撮影時刻でグループ化。同じ時間帯の写真を手がかりに場所を提案し、確認してからまとめて書き込みます。書き込みは記録され、いつでも元に戻せます。",
       "hero.storeBtn": "App Store で見る",
       "hero.moreBtn": "使い方をみる",
-      "hero.meta": "Mac 版は App Store で配信中 · iPhone・iPad 版は近日公開",
+      "hero.meta": "App Store で配信中 · Mac・iPhone・iPad に対応",
 
       "ch1.eyebrow": "撮影時刻でグループ化 · 近くの写真から提案",
       "ch1.h1": "位置情報のない写真だけを",
@@ -523,7 +568,7 @@
       "faq.q4": "写真そのものは変わりますか？",
       "faq.a4": "書き込むのは場所だけ。写真の内容、撮影日時、ほかのメタデータは変わらず、削除もされません。GPS 位置情報のない動画にも場所を補えます。",
       "faq.q5": "対応機種と OS は？",
-      "faq.a5": "Mac、iPhone、iPad に対応し、macOS 26・iOS 26・iPadOS 26 が必要です。Mac 版は App Store で配信中、iPhone・iPad 版は近日公開。購入は全プラットフォーム共通です。",
+      "faq.a5": "Mac、iPhone、iPad に対応し、macOS 26・iOS 26・iPadOS 26 が必要です。すべてのバージョンが App Store で配信中で、1 回の購入で全プラットフォーム共通で使えます。",
       "faq.q6": "プライバシーポリシーや利用規約はどこにありますか？",
       "faq.a6": "サイト内の ",
       "faq.privacy": "プライバシーポリシー",
@@ -550,15 +595,30 @@
       "foot.trademark": "Apple、Apple ロゴ、Mac、iPhone、iPad、iCloud、App Store は、米国およびその他の国と地域で登録された Apple Inc. の商標です。",
       "foot.legal": "© 2026 Placr · 個人開発",
 
-      "alt.home": "Mac と iPhone での Placr の審閲画面",
+      "nav.menu": "ナビゲーションメニューを開閉",
+      "bridge.aria": "位置補完の仕組み：カメラの写真を同じ時間帯の参照写真と照合",
+      "bridge.camTag": "カメラ原画 · GPS なし",
+      "bridge.match": "同時間帯で照合",
+      "bridge.refTag": "iPhone 参照 · 位置あり",
+      "compare.noteBefore": "書き込み前：枚数・地名・座標を一覧で確認してから一括書き込みを実行。",
+      "compare.noteAfter": "書き込み後：バッチごとに端末内へ記録を残し、いつでも元の状態に復元可能。",
+      "priv.b1t": "写真は端末の外に出ない",
+      "priv.b1d": "元画像・サムネイル・ファイル名は常に端末内に保持",
+      "priv.b2t": "登録不要 · 追跡なし",
+      "priv.b2d": "アカウント不要、広告 SDK や外部解析ツールも不使用",
+      "priv.b3t": "自分の iCloud にのみ同期",
+      "priv.b3d": "進捗と記録はあなた自身のプライベート DB にのみ保存",
+
+      "alt.home": "Mac・iPad・iPhone での Placr の審閲画面",
       "alt.review": "iPhone 画面上半のクローズアップ：月ごとに位置情報のない写真を審閲",
       "alt.confirm": "iPhone 画面上半のクローズアップ：グループの候補場所を確認",
       "alt.single": "書き込み待ちバッチの確認画面（iPhone）",
       "alt.before": "書き込み確認画面のイメージ",
-      "alt.duo": "iPhone と Mac での Placr の場所変更画面",
+      "alt.after": "書き込み記録と復元画面のイメージ",
+      "alt.duo": "iPad と iPhone での Placr の場所変更画面",
       "alt.place": "場所変更パネルのイメージ",
       "alt.map": "マップで場所を選ぶ様子のイメージ",
-      "alt.sync": "iPhone 画面上半のクローズアップ：iCloud 同期の状態"
+      "alt.sync": "iPhone 画面上半のクローズアップ：書き込み履歴"
     },
 
     "en": {
@@ -583,7 +643,7 @@
       "hero.support": "Placr scans your photo library once, groups photos without a location by capture time, suggests places using photos taken around the same time, and writes them in batches after you confirm. Every write leaves a record you can restore.",
       "hero.storeBtn": "View on the App Store",
       "hero.moreBtn": "How it works",
-      "hero.meta": "Available on the App Store for Mac · iPhone and iPad coming soon",
+      "hero.meta": "Available on the App Store for Mac, iPhone, and iPad",
 
       "ch1.eyebrow": "Grouped by Time · Nearby References",
       "ch1.h1": "Only the photos missing a location",
@@ -608,7 +668,7 @@
       "ch2.sub": "Placr never modifies photos on its own. Candidate places are saved group by group and written only after the batch confirmation screen checks out. Every write leaves a record, so mistakes can be undone.",
       "ch2.modeBefore": "Confirm",
       "ch2.modeAfter": "Record",
-      "ch2.c1a": "Flip the switch to follow a write",
+      "ch2.c1a": "Switch views to follow a write",
       "ch2.c1b": "Confirm once, write in bulk, keep the record",
       "ch2.c1desc": "These screenshots show the Confirm and Record screens. Each write records the places and time as they were, and a whole batch can be restored from the record.",
       "ch2.pillMeta": "Location only",
@@ -662,7 +722,7 @@
       "faq.q4": "Does it change the photos themselves?",
       "faq.a4": "Only the location is written. Photo content, capture time, and other metadata stay untouched, and nothing is deleted. Videos without GPS can get a location too.",
       "faq.q5": "Which devices and systems are supported?",
-      "faq.a5": "Placr works on Mac, iPhone, and iPad, and requires macOS 26, iOS 26, or iPadOS 26. The Mac version is on the App Store now; iPhone and iPad are coming soon. One purchase works across all platforms.",
+      "faq.a5": "Placr works on Mac, iPhone, and iPad, and requires macOS 26, iOS 26, or iPadOS 26. All versions are available on the App Store, and a single purchase works across all platforms.",
       "faq.q6": "Where can I read the privacy policy, terms, or get help?",
       "faq.a6": "Read them on this site: ",
       "faq.privacy": "Privacy Policy",
@@ -689,15 +749,30 @@
       "foot.trademark": "Apple, the Apple logo, Mac, iPhone, iPad, iCloud, and App Store are trademarks of Apple Inc., registered in the U.S. and other countries and regions.",
       "foot.legal": "© 2026 Placr · Independent software",
 
-      "alt.home": "Placr's review screen on Mac and iPhone",
+      "nav.menu": "Toggle navigation menu",
+      "bridge.aria": "How matching works: camera photos inherit location from nearby iPhone reference shots",
+      "bridge.camTag": "Camera · No GPS",
+      "bridge.match": "Same-time match",
+      "bridge.refTag": "iPhone ref · Geotagged",
+      "compare.noteBefore": "Before write: verify photo count, place name, and coordinates before committing.",
+      "compare.noteAfter": "After write: every batch is logged locally so you can restore anytime.",
+      "priv.b1t": "Photos Stay On-Device",
+      "priv.b1d": "Originals, thumbnails, and filenames never leave your device",
+      "priv.b2t": "No Accounts · No Tracking",
+      "priv.b2d": "Zero sign-ups, zero ad SDKs, and zero third-party analytics",
+      "priv.b3t": "Private iCloud Sync",
+      "priv.b3d": "Progress and write logs sync only to your private iCloud DB",
+
+      "alt.home": "Placr's review workspace on Mac, iPad, and iPhone",
       "alt.review": "Close-up of the top half of an iPhone: reviewing photos without a location, month by month",
       "alt.confirm": "Close-up of the top half of an iPhone: confirming a candidate place for a group",
       "alt.single": "iPhone screen showing the batch confirmation before a write",
       "alt.before": "Illustration of the confirm-before-write screen",
-      "alt.duo": "Placr's change-location screens on iPhone and Mac",
+      "alt.after": "Illustration of the write history and restore screen",
+      "alt.duo": "Placr's change-location screens on iPad and iPhone",
       "alt.place": "The change-location panel",
       "alt.map": "Picking a place on the map",
-      "alt.sync": "Close-up of the top half of an iPhone: iCloud sync status"
+      "alt.sync": "Close-up of the top half of an iPhone: write history"
     },
 
     "de": {
@@ -722,7 +797,7 @@
       "hero.support": "Placr durchsucht deine Mediathek einmal, gruppiert Fotos ohne Standort nach Aufnahmezeit, schlägt Orte anhand von Fotos aus derselben Zeit vor und schreibt sie nach deiner Bestätigung gesammelt in „Fotos“. Jeder Schreibvorgang wird protokolliert und ist jederzeit rückgängig machbar.",
       "hero.storeBtn": "Im App Store ansehen",
       "hero.moreBtn": "So funktioniert es",
-      "hero.meta": "Für Mac im App Store erhältlich · iPhone und iPad folgen in Kürze",
+      "hero.meta": "Im App Store erhältlich · Für Mac, iPhone und iPad",
 
       "ch1.eyebrow": "Nach Zeit gruppiert · Referenzen aus der Nähe",
       "ch1.h1": "Nur die Fotos ohne Standort",
@@ -747,7 +822,7 @@
       "ch2.sub": "Placr bearbeitet deine Fotos nie automatisch. Kandidaten-Standorte werden Gruppe für Gruppe gesichert und erst geschrieben, wenn das Bestätigungsfenster stimmt. Jeder Schreibvorgang wird protokolliert – Fehler lassen sich zurücknehmen.",
       "ch2.modeBefore": "Bestätigen",
       "ch2.modeAfter": "Protokoll",
-      "ch2.c1a": "Schalter umlegen und dem Schreibvorgang folgen",
+      "ch2.c1a": "Ansicht wechseln und dem Schreibvorgang folgen",
       "ch2.c1b": "Einmal bestätigen, gesammelt schreiben, protokolliert bleiben",
       "ch2.c1desc": "Die Screenshots zeigen die Bestätigungs- und die Protokollansicht. Jeder Schreibvorgang hält Ort und Zeitpunkt fest; ganze Batches lassen sich aus dem Protokoll wiederherstellen.",
       "ch2.pillMeta": "Nur der Standort",
@@ -801,7 +876,7 @@
       "faq.q4": "Werden die Fotos selbst verändert?",
       "faq.a4": "Geschrieben wird nur der Standort. Inhalt, Aufnahmezeit und weitere Metadaten bleiben unangetastet, gelöscht wird nichts. Auch Videos ohne GPS bekommen einen Ort.",
       "faq.q5": "Welche Geräte und Systeme werden unterstützt?",
-      "faq.a5": "Placr läuft auf Mac, iPhone und iPad und benötigt macOS 26, iOS 26 oder iPadOS 26. Die Mac-Version ist im App Store, iPhone und iPad folgen in Kürze; ein Kauf gilt plattformübergreifend.",
+      "faq.a5": "Placr läuft auf Mac, iPhone und iPad und benötigt macOS 26, iOS 26 oder iPadOS 26. Alle Versionen sind im App Store erhältlich; ein einziger Kauf gilt plattformübergreifend.",
       "faq.q6": "Wo finde ich Datenschutz, Nutzungsbedingungen und Support?",
       "faq.a6": "Auf dieser Website: ",
       "faq.privacy": "Datenschutzrichtlinie",
@@ -828,15 +903,30 @@
       "foot.trademark": "Apple, das Apple-Logo, Mac, iPhone, iPad, iCloud und App Store sind Marken der Apple Inc., in den USA und anderen Ländern und Regionen eingetragen.",
       "foot.legal": "© 2026 Placr · Independent-Software",
 
-      "alt.home": "Placrs Prüfansicht auf Mac und iPhone",
+      "nav.menu": "Navigationsmenü ein- oder ausblenden",
+      "bridge.aria": "Funktionsweise: Kamerafotos übernehmen den Standort zeitnaher iPhone-Referenzfotos",
+      "bridge.camTag": "Kamera · Kein GPS",
+      "bridge.match": "Zeitgleicher Abgleich",
+      "bridge.refTag": "iPhone-Referenz · Mit Ort",
+      "compare.noteBefore": "Vor dem Schreiben: Anzahl, Ortsname und Koordinaten prüfen, bevor der Batch startet.",
+      "compare.noteAfter": "Nach dem Schreiben: Jeder Batch wird lokal protokolliert und ist jederzeit wiederherstellbar.",
+      "priv.b1t": "Fotos bleiben auf dem Gerät",
+      "priv.b1d": "Originale, Miniaturen und Dateinamen verlassen nie dein Gerät",
+      "priv.b2t": "Kein Konto · Kein Tracking",
+      "priv.b2d": "Keine Registrierung, keine Werbe-SDKs und keine Drittanbieter-Analyse",
+      "priv.b3t": "Privater iCloud-Sync",
+      "priv.b3d": "Fortschritt und Protokoll liegen nur in deiner privaten iCloud-DB",
+
+      "alt.home": "Placrs Prüfansicht auf Mac, iPad und iPhone",
       "alt.review": "Nahaufnahme der oberen iPhone-Hälfte: Fotos ohne Standort, Monat für Monat",
       "alt.confirm": "Nahaufnahme der oberen iPhone-Hälfte: Kandidaten-Ort für eine Gruppe bestätigen",
       "alt.single": "iPhone-Ansicht der Batch-Bestätigung vor dem Schreiben",
       "alt.before": "Beispielansicht der Bestätigung vor dem Schreiben",
-      "alt.duo": "Placrs Ansichten zum Ändern des Ortes auf iPhone und Mac",
+      "alt.after": "Beispielansicht des Schreibprotokolls und der Wiederherstellung",
+      "alt.duo": "Placrs Ansichten zum Ändern des Ortes auf iPad und iPhone",
       "alt.place": "Das Panel zum Ändern des Ortes",
       "alt.map": "Einen Ort auf der Karte auswählen",
-      "alt.sync": "Nahaufnahme der oberen iPhone-Hälfte: iCloud-Sync-Status"
+      "alt.sync": "Nahaufnahme der oberen iPhone-Hälfte: Schreibverlauf"
     },
 
     "es": {
@@ -861,7 +951,7 @@
       "hero.support": "Placr analiza tu fototeca una vez, agrupa por fecha de captura las fotos sin ubicación, sugiere lugares a partir de fotos de la misma época y las escribe por lotes cuando confirmas. Cada escritura queda registrada y se puede restaurar.",
       "hero.storeBtn": "Ver en el App Store",
       "hero.moreBtn": "Cómo funciona",
-      "hero.meta": "Disponible en el App Store para Mac · iPhone y iPad muy pronto",
+      "hero.meta": "Disponible en el App Store para Mac, iPhone e iPad",
 
       "ch1.eyebrow": "Agrupadas por fecha · Referencias cercanas",
       "ch1.h1": "Solo las fotos sin ubicación",
@@ -886,7 +976,7 @@
       "ch2.sub": "Placr nunca modifica tus fotos por su cuenta. Las ubicaciones candidatas se guardan grupo a grupo y se escriben solo cuando la pantalla de confirmación por lotes cuadra. Cada escritura queda registrada, así los errores se deshacen.",
       "ch2.modeBefore": "Confirmar",
       "ch2.modeAfter": "Registro",
-      "ch2.c1a": "Cambia el interruptor y sigue una escritura",
+      "ch2.c1a": "Alterna la vista y sigue una escritura",
       "ch2.c1b": "Confirmar una vez, escribir por lotes, dejar registro",
       "ch2.c1desc": "Estas capturas muestran las pantallas de confirmación y de registro. Cada escritura anota los lugares y el momento tal como fueron, y un lote entero se restaura desde el registro.",
       "ch2.pillMeta": "Solo la ubicación",
@@ -940,7 +1030,7 @@
       "faq.q4": "¿Cambia las fotos en sí?",
       "faq.a4": "Solo se escribe la ubicación. El contenido, la fecha de captura y demás metadatos quedan intactos, y no se borra nada. Los vídeos sin GPS también pueden recibir su lugar.",
       "faq.q5": "¿Qué dispositivos y sistemas son compatibles?",
-      "faq.a5": "Placr funciona en Mac, iPhone e iPad y requiere macOS 26, iOS 26 o iPadOS 26. La versión de Mac ya está en el App Store; las de iPhone y iPad llegan pronto. Una sola compra vale para todas las plataformas.",
+      "faq.a5": "Placr funciona en Mac, iPhone e iPad y requiere macOS 26, iOS 26 o iPadOS 26. Todas las versiones están disponibles en el App Store y una sola compra vale para todas las plataformas.",
       "faq.q6": "¿Dónde veo la política de privacidad, las condiciones o el soporte?",
       "faq.a6": "En este sitio: ",
       "faq.privacy": "Política de privacidad",
@@ -967,15 +1057,30 @@
       "foot.trademark": "Apple, el logotipo de Apple, Mac, iPhone, iPad, iCloud y App Store son marcas de Apple Inc., registradas en EE. UU. y en otros países y regiones.",
       "foot.legal": "© 2026 Placr · Software independiente",
 
-      "alt.home": "Pantalla de revisión de Placr en Mac e iPhone",
+      "nav.menu": "Abrir o cerrar el menú de navegación",
+      "bridge.aria": "Cómo funciona: las fotos de cámara obtienen su lugar de fotos de referencia cercanas",
+      "bridge.camTag": "Cámara · Sin GPS",
+      "bridge.match": "Coincidencia temporal",
+      "bridge.refTag": "Ref. iPhone · Con GPS",
+      "compare.noteBefore": "Antes de escribir: revisa cantidad de fotos, lugar y coordenadas antes de aplicar el lote.",
+      "compare.noteAfter": "Después de escribir: cada lote queda registrado en el dispositivo para restaurar cuando quieras.",
+      "priv.b1t": "Las fotos no salen del equipo",
+      "priv.b1d": "Originales, miniaturas y nombres permanecen siempre en tus dispositivos",
+      "priv.b2t": "Sin cuentas · Sin rastreo",
+      "priv.b2d": "Sin registro, sin SDK publicitarios ni analítica de terceros",
+      "priv.b3t": "iCloud privado",
+      "priv.b3d": "El progreso y el registro solo se guardan en tu base privada de iCloud",
+
+      "alt.home": "Pantalla de revisión de Placr en Mac, iPad e iPhone",
       "alt.review": "Primer plano de la mitad superior del iPhone: revisar fotos sin ubicación, mes a mes",
       "alt.confirm": "Primer plano de la mitad superior del iPhone: confirmar el lugar candidato de un grupo",
       "alt.single": "Pantalla de iPhone con la confirmación por lotes antes de escribir",
       "alt.before": "Ilustración de la pantalla de confirmación previa",
-      "alt.duo": "Pantallas de cambio de ubicación de Placr en iPhone y Mac",
+      "alt.after": "Ilustración de la pantalla de registro y restauración",
+      "alt.duo": "Pantallas de cambio de ubicación de Placr en iPad e iPhone",
       "alt.place": "Panel para cambiar la ubicación",
       "alt.map": "Elegir un lugar en el mapa",
-      "alt.sync": "Primer plano de la mitad superior del iPhone: estado de sincronización de iCloud"
+      "alt.sync": "Primer plano de la mitad superior del iPhone: historial de escritura"
     },
 
     "fr": {
@@ -1000,7 +1105,7 @@
       "hero.support": "Placr analyse votre photothèque une fois, regroupe par date de prise de vue les photos sans localisation, suggère des lieux à partir des photos de la même période et les écrit par lots après votre confirmation. Chaque écriture laisse une trace restaurable.",
       "hero.storeBtn": "Voir sur l'App Store",
       "hero.moreBtn": "Comment ça marche",
-      "hero.meta": "Disponible sur l'App Store pour Mac · iPhone et iPad bientôt disponibles",
+      "hero.meta": "Disponible sur l'App Store pour Mac, iPhone et iPad",
 
       "ch1.eyebrow": "Regroupées par date · Références proches",
       "ch1.h1": "Seulement les photos sans localisation",
@@ -1025,7 +1130,7 @@
       "ch2.sub": "Placr ne modifie jamais vos photos de lui-même. Les positions candidates s'enregistrent groupe par groupe et ne s'écrivent qu'une fois l'écran de confirmation vérifié. Chaque écriture laisse une trace, si bien que les erreurs se réparent.",
       "ch2.modeBefore": "Confirmer",
       "ch2.modeAfter": "Historique",
-      "ch2.c1a": "Basculer l'interrupteur pour suivre une écriture",
+      "ch2.c1a": "Changez d'onglet pour suivre une écriture",
       "ch2.c1b": "Confirmer une fois, écrire par lots, garder la trace",
       "ch2.c1desc": "Ces captures montrent les écrans de confirmation et d'historique. Chaque écriture consigne les lieux et le moment tels quels, et un lot entier se rétablit depuis l'historique.",
       "ch2.pillMeta": "Position seulement",
@@ -1079,7 +1184,7 @@
       "faq.q4": "Les photos elles-mêmes changent-elles ?",
       "faq.a4": "Seule la position s'écrit. Contenu, date de prise de vue et autres métadonnées restent intacts, rien ne se supprime. Les vidéos sans GPS peuvent aussi recevoir leur lieu.",
       "faq.q5": "Quels appareils et systèmes sont pris en charge ?",
-      "faq.a5": "Placr fonctionne sur Mac, iPhone et iPad et exige macOS 26, iOS 26 ou iPadOS 26. La version Mac est sur l'App Store ; les versions iPhone et iPad arrivent bientôt. Un seul achat vaut pour toutes les plateformes.",
+      "faq.a5": "Placr fonctionne sur Mac, iPhone et iPad et exige macOS 26, iOS 26 ou iPadOS 26. Toutes les versions sont disponibles sur l'App Store et un seul achat vaut pour toutes les plateformes.",
       "faq.q6": "Où trouver la politique de confidentialité, les conditions ou l'assistance ?",
       "faq.a6": "Sur ce site : ",
       "faq.privacy": "Politique de confidentialité",
@@ -1106,15 +1211,30 @@
       "foot.trademark": "Apple, le logo Apple, Mac, iPhone, iPad, iCloud et App Store sont des marques d'Apple Inc., déposées aux États-Unis et dans d'autres pays et régions.",
       "foot.legal": "© 2026 Placr · Logiciel indépendant",
 
-      "alt.home": "Écran de révision de Placr sur Mac et iPhone",
+      "nav.menu": "Ouvrir ou fermer le menu de navigation",
+      "bridge.aria": "Principe : les photos d'appareil récupèrent le lieu des photos iPhone prises au même moment",
+      "bridge.camTag": "Boîtier · Sans GPS",
+      "bridge.match": "Même créneau horaire",
+      "bridge.refTag": "Réf. iPhone · Géolocalisée",
+      "compare.noteBefore": "Avant écriture : vérifiez le nombre de photos, le lieu et les coordonnées avant validation.",
+      "compare.noteAfter": "Après écriture : chaque lot est consigné localement et peut être rétabli à tout moment.",
+      "priv.b1t": "Photos 100 % sur l'appareil",
+      "priv.b1d": "Originaux, vignettes et noms de fichiers ne quittent jamais vos appareils",
+      "priv.b2t": "Sans compte · Sans pistage",
+      "priv.b2d": "Aucune inscription, aucun SDK publicitaire ni suivi tiers",
+      "priv.b3t": "Synchro iCloud privée",
+      "priv.b3d": "Avancement et historique restent dans votre base privée iCloud",
+
+      "alt.home": "Écran de révision de Placr sur Mac, iPad et iPhone",
       "alt.review": "Gros plan sur la moitié supérieure de l'iPhone : réviser les photos sans localisation, mois par mois",
       "alt.confirm": "Gros plan sur la moitié supérieure de l'iPhone : confirmer le lieu candidat d'un groupe",
       "alt.single": "Écran iPhone de confirmation par lots avant écriture",
       "alt.before": "Illustration de l'écran de confirmation préalable",
-      "alt.duo": "Écrans de changement de lieu de Placr sur iPhone et Mac",
+      "alt.after": "Illustration de l'écran d'historique et de restauration",
+      "alt.duo": "Écrans de changement de lieu de Placr sur iPad et iPhone",
       "alt.place": "Le panneau de changement de lieu",
       "alt.map": "Choisir un lieu sur la carte",
-      "alt.sync": "Gros plan sur la moitié supérieure de l'iPhone : état de la synchronisation iCloud"
+      "alt.sync": "Gros plan sur la moitié supérieure de l'iPhone : historique des écritures"
     },
 
     "it": {
@@ -1139,7 +1259,7 @@
       "hero.support": "Placr analizza la libreria una volta sola, raggruppa per data di scatto le foto senza posizione, suggerisce luoghi usando le foto dello stesso periodo e le scrive in blocco dopo la tua conferma. Ogni scrittura lascia una traccia che puoi ripristinare.",
       "hero.storeBtn": "Vedi sull'App Store",
       "hero.moreBtn": "Come funziona",
-      "hero.meta": "Disponibile sull'App Store per Mac · iPhone e iPad in arrivo",
+      "hero.meta": "Disponibile sull'App Store per Mac, iPhone e iPad",
 
       "ch1.eyebrow": "Raggruppate per data · Riferimenti vicini",
       "ch1.h1": "Solo le foto senza posizione",
@@ -1164,7 +1284,7 @@
       "ch2.sub": "Placr non modifica mai le foto di propria iniziativa. Le posizioni candidate si salvano gruppo per gruppo e si scrivono solo quando la schermata di conferma torna. Ogni scrittura finisce in cronologia, così gli errori si annullano.",
       "ch2.modeBefore": "Conferma",
       "ch2.modeAfter": "Cronologia",
-      "ch2.c1a": "Muovi l'interruttore e segui una scrittura",
+      "ch2.c1a": "Cambia vista e segui una scrittura",
       "ch2.c1b": "Conferma una volta, scrivi in blocco, conserva la traccia",
       "ch2.c1desc": "Queste schermate mostrano le viste di conferma e cronologia. Ogni scrittura annota luoghi e momento così com'erano, e un intero blocco si ripristina dalla cronologia.",
       "ch2.pillMeta": "Solo la posizione",
@@ -1218,7 +1338,7 @@
       "faq.q4": "Cambia le foto in sé?",
       "faq.a4": "Si scrive solo la posizione. Contenuto, data di scatto e altri metadati restano intatti, e nulla viene eliminato. Anche i video senza GPS possono ricevere il loro luogo.",
       "faq.q5": "Quali dispositivi e sistemi sono supportati?",
-      "faq.a5": "Placr funziona su Mac, iPhone e iPad e richiede macOS 26, iOS 26 o iPadOS 26. La versione per Mac è sull'App Store; quelle per iPhone e iPad arrivano presto. Un solo acquisto vale per tutte le piattaforme.",
+      "faq.a5": "Placr funziona su Mac, iPhone e iPad e richiede macOS 26, iOS 26 o iPadOS 26. Tutte le versioni sono disponibili sull'App Store e un solo acquisto vale per tutte le piattaforme.",
       "faq.q6": "Dove trovo informativa sulla privacy, condizioni e supporto?",
       "faq.a6": "Su questo sito: ",
       "faq.privacy": "Informativa sulla privacy",
@@ -1245,15 +1365,30 @@
       "foot.trademark": "Apple, il logo Apple, Mac, iPhone, iPad, iCloud e App Store sono marchi di Apple Inc., registrati negli USA e in altri Paesi e regioni.",
       "foot.legal": "© 2026 Placr · Software indipendente",
 
-      "alt.home": "Schermata di revisione di Placr su Mac e iPhone",
+      "nav.menu": "Apri o chiudi il menu di navigazione",
+      "bridge.aria": "Come funziona: le foto della fotocamera ereditano il luogo dagli scatti iPhone dello stesso orario",
+      "bridge.camTag": "Fotocamera · Senza GPS",
+      "bridge.match": "Stessa fascia oraria",
+      "bridge.refTag": "Rif. iPhone · Con posizione",
+      "compare.noteBefore": "Prima di scrivere: controlla numero di foto, luogo e coordinate prima della conferma.",
+      "compare.noteAfter": "Dopo la scrittura: ogni blocco resta in cronologia locale ed è ripristinabile in qualsiasi momento.",
+      "priv.b1t": "Foto sempre sul dispositivo",
+      "priv.b1d": "Originali, miniature e nomi file non lasciano mai i tuoi dispositivi",
+      "priv.b2t": "Zero account · Zero tracciamento",
+      "priv.b2d": "Nessuna registrazione, nessun SDK pubblicitario né analisi di terze parti",
+      "priv.b3t": "iCloud privato",
+      "priv.b3d": "Avanzamento e cronologia restano solo nel tuo database privato iCloud",
+
+      "alt.home": "Schermata di revisione di Placr su Mac, iPad e iPhone",
       "alt.review": "Primo piano della metà superiore dell'iPhone: revisione delle foto senza posizione, mese per mese",
       "alt.confirm": "Primo piano della metà superiore dell'iPhone: conferma del luogo candidato di un gruppo",
       "alt.single": "Schermata iPhone della conferma in blocco prima della scrittura",
       "alt.before": "Illustrazione della schermata di conferma preliminare",
-      "alt.duo": "Schermate di cambio luogo di Placr su iPhone e Mac",
+      "alt.after": "Illustrazione della schermata di cronologia e ripristino",
+      "alt.duo": "Schermate di cambio luogo di Placr su iPad e iPhone",
       "alt.place": "Il pannello per cambiare luogo",
       "alt.map": "Scegliere un luogo sulla mappa",
-      "alt.sync": "Primo piano della metà superiore dell'iPhone: stato della sincronizzazione iCloud"
+      "alt.sync": "Primo piano della metà superiore dell'iPhone: cronologia delle scritture"
     },
 
     "pt-BR": {
@@ -1278,7 +1413,7 @@
       "hero.support": "O Placr analisa sua fototeca uma vez, agrupa por hora de captura as fotos sem localização, sugere locais usando fotos do mesmo período e as grava em lote depois da sua confirmação. Cada gravação deixa um registro que dá para restaurar.",
       "hero.storeBtn": "Ver na App Store",
       "hero.moreBtn": "Como funciona",
-      "hero.meta": "Disponível na App Store para Mac · iPhone e iPad em breve",
+      "hero.meta": "Disponível na App Store para Mac, iPhone e iPad",
 
       "ch1.eyebrow": "Agrupadas por hora · Referências próximas",
       "ch1.h1": "Só as fotos sem localização",
@@ -1303,7 +1438,7 @@
       "ch2.sub": "O Placr nunca altera suas fotos por conta própria. Os locais candidatos são salvos grupo a grupo e só gravados quando a tela de confirmação em lote confere. Cada gravação fica registrada, então dá para desfazer erros.",
       "ch2.modeBefore": "Confirmar",
       "ch2.modeAfter": "Registro",
-      "ch2.c1a": "Mude a chave e acompanhe uma gravação",
+      "ch2.c1a": "Alterne a visão e acompanhe uma gravação",
       "ch2.c1b": "Confirme uma vez, grave em lote, mantenha o registro",
       "ch2.c1desc": "Essas capturas mostram as telas de confirmação e de registro. Cada gravação anota os lugares e o momento como estavam, e um lote inteiro pode ser restaurado pelo registro.",
       "ch2.pillMeta": "Só o local",
@@ -1357,7 +1492,7 @@
       "faq.q4": "As fotos em si mudam?",
       "faq.a4": "Só o local é gravado. Conteúdo, data de captura e demais metadados ficam intactos, e nada é apagado. Vídeos sem GPS também podem receber um lugar.",
       "faq.q5": "Quais aparelhos e sistemas são suportados?",
-      "faq.a5": "O Placr funciona em Mac, iPhone e iPad e exige macOS 26, iOS 26 ou iPadOS 26. A versão para Mac já está na App Store; as de iPhone e iPad chegam em breve. Uma única compra vale para todas as plataformas.",
+      "faq.a5": "O Placr funciona em Mac, iPhone e iPad e exige macOS 26, iOS 26 ou iPadOS 26. Todas as versões estão disponíveis na App Store e uma única compra vale para todas as plataformas.",
       "faq.q6": "Onde vejo a política de privacidade, os termos e o suporte?",
       "faq.a6": "Neste site: ",
       "faq.privacy": "Política de Privacidade",
@@ -1384,15 +1519,30 @@
       "foot.trademark": "Apple, o logotipo da Apple, Mac, iPhone, iPad, iCloud e App Store são marcas da Apple Inc., registradas nos EUA e em outros países e regiões.",
       "foot.legal": "© 2026 Placr · Software independente",
 
-      "alt.home": "Tela de revisão do Placr no Mac e no iPhone",
+      "nav.menu": "Abrir ou fechar o menu de navegação",
+      "bridge.aria": "Como funciona: fotos da câmera herdam o local de fotos de referência do iPhone no mesmo horário",
+      "bridge.camTag": "Câmera · Sem GPS",
+      "bridge.match": "Mesmo período",
+      "bridge.refTag": "Ref. iPhone · Com local",
+      "compare.noteBefore": "Antes de gravar: confira quantidade de fotos, local e coordenadas antes de aplicar o lote.",
+      "compare.noteAfter": "Depois de gravar: cada lote fica registrado no aparelho para restaurar quando quiser.",
+      "priv.b1t": "Fotos sempre no aparelho",
+      "priv.b1d": "Originais, miniaturas e nomes de arquivo nunca saem dos seus dispositivos",
+      "priv.b2t": "Sem conta · Sem rastreio",
+      "priv.b2d": "Sem cadastro, sem SDKs de anúncios nem análise de terceiros",
+      "priv.b3t": "iCloud privado",
+      "priv.b3d": "Progresso e registros ficam apenas no seu banco privado do iCloud",
+
+      "alt.home": "Tela de revisão do Placr no Mac, iPad e iPhone",
       "alt.review": "Close da metade superior do iPhone: revisando fotos sem local, mês a mês",
       "alt.confirm": "Close da metade superior do iPhone: confirmando o local candidato de um grupo",
       "alt.single": "Tela do iPhone com a confirmação em lote antes de gravar",
       "alt.before": "Ilustração da tela de confirmação prévia",
-      "alt.duo": "Telas de alteração de local do Placr no iPhone e no Mac",
+      "alt.after": "Ilustração da tela de registro e restauração",
+      "alt.duo": "Telas de alteração de local do Placr no iPad e no iPhone",
       "alt.place": "O painel para alterar o local",
       "alt.map": "Escolhendo um lugar no mapa",
-      "alt.sync": "Close da metade superior do iPhone: status da sincronização iCloud"
+      "alt.sync": "Close da metade superior do iPhone: histórico de gravações"
     },
 
     "ko": {
@@ -1417,7 +1567,7 @@
       "hero.support": "Placr는 사진 보관함을 한 번만 훑어 위치 없는 사진을 촬영 시각으로 묶고, 같은 시간대 사진을 참고해 장소를 제안한 뒤 확인하면 한꺼번에 기록합니다. 기록할 때마다 내역이 남아 언제든 되돌릴 수 있어요.",
       "hero.storeBtn": "App Store에서 보기",
       "hero.moreBtn": "작동 방식 보기",
-      "hero.meta": "Mac 버전 App Store 출시 · iPhone과 iPad 버전 곧 공개",
+      "hero.meta": "App Store 출시 · Mac, iPhone, iPad 지원",
 
       "ch1.eyebrow": "시각순 그룹화 · 가까운 사진 참고",
       "ch1.h1": "위치 없는 사진만 골라서",
@@ -1442,7 +1592,7 @@
       "ch2.sub": "Placr는 사진을 저절로 고치지 않습니다. 후보 위치를 그룹마다 저장하고, 한 번에 확인하는 화면이 맞을 때만 기록해요. 기록할 때마다 내역이 남아 잘못 기록해도 되돌릴 수 있습니다.",
       "ch2.modeBefore": "확인",
       "ch2.modeAfter": "기록 내역",
-      "ch2.c1a": "스위치를 넘겨 기록 흐름 보기",
+      "ch2.c1a": "화면을 전환해 기록 흐름 보기",
       "ch2.c1b": "한 번 확인하고, 한꺼번에 기록하고, 내역으로 남기기",
       "ch2.c1desc": "「확인」 화면과 「기록 내역」 화면의 예시입니다. 기록할 때마다 그때의 장소와 시각이 남고, 내역 화면에서 그룹 전체를 되돌릴 수 있어요.",
       "ch2.pillMeta": "위치만 기록",
@@ -1496,7 +1646,7 @@
       "faq.q4": "사진 자체가 바뀌나요?",
       "faq.a4": "위치만 기록합니다. 사진 내용, 촬영 시각, 그 밖의 메타데이터는 그대로이고 지워지지도 않아요. GPS가 없는 동영상도 위치를 채울 수 있습니다.",
       "faq.q5": "어떤 기기와 OS를 지원하나요?",
-      "faq.a5": "Mac, iPhone, iPad에서 작동하고 macOS 26, iOS 26 또는 iPadOS 26이 필요해요. Mac 버전은 App Store에 출시되어 있고 iPhone·iPad 버전은 곧 공개됩니다. 한 번 구매면 모든 플랫폼에서 쓸 수 있어요.",
+      "faq.a5": "Mac, iPhone, iPad에서 작동하고 macOS 26, iOS 26 또는 iPadOS 26이 필요해요. 모든 버전이 App Store에 출시되어 있으며, 한 번 구매면 모든 플랫폼에서 쓸 수 있어요.",
       "faq.q6": "개인정보 처리방침과 이용 약관은 어디서 보나요?",
       "faq.a6": "이 사이트에서 볼 수 있습니다: ",
       "faq.privacy": "개인정보 처리방침",
@@ -1523,26 +1673,42 @@
       "foot.trademark": "Apple, Apple 로고, Mac, iPhone, iPad, iCloud 및 App Store는 미국 및 기타 국가와 지역에 등록된 Apple Inc.의 상표입니다.",
       "foot.legal": "© 2026 Placr · 인디 개발",
 
-      "alt.home": "Mac과 iPhone에서의 Placr 검토 화면",
+      "nav.menu": "탐색 메뉴 열기 또는 닫기",
+      "bridge.aria": "위치 매칭 원리: 카메라 사진이 같은 시간대 iPhone 참고 사진에서 장소를 이어받음",
+      "bridge.camTag": "카메라 원본 · GPS 없음",
+      "bridge.match": "같은 시간대 매칭",
+      "bridge.refTag": "iPhone 참고 · 좌표 포함",
+      "compare.noteBefore": "기록 전: 사진 장수, 장소 이름, 좌표를 한눈에 확인한 뒤 일괄 기록을 실행합니다.",
+      "compare.noteAfter": "기록 후: 배치마다 기기 내에 내역이 남아 언제든 원래 상태로 되돌릴 수 있습니다.",
+      "priv.b1t": "사진은 기기 밖으로 나가지 않음",
+      "priv.b1d": "원본, 썸네일, 파일 이름은 언제나 내 기기에만 보관",
+      "priv.b2t": "계정 없음 · 추적 없음",
+      "priv.b2d": "회원가입 불필요, 광고 SDK 및 외부 분석 도구 미사용",
+      "priv.b3t": "비공개 iCloud 동기화",
+      "priv.b3d": "검토 진행과 내역은 본인 전용 비공개 DB에만 저장",
+
+      "alt.home": "Mac, iPad, iPhone에서의 Placr 검토 화면",
       "alt.review": "iPhone 화면 상단 클로즈업: 위치 없는 사진을 월별로 검토",
       "alt.confirm": "iPhone 화면 상단 클로즈업: 그룹의 후보 장소 확인",
       "alt.single": "기록 전 그룹 확인 화면(iPhone)",
       "alt.before": "기록 전 확인 화면 예시",
-      "alt.duo": "iPhone과 Mac에서의 Placr 위치 변경 화면",
+      "alt.after": "기록 내역 및 복원 화면 예시",
+      "alt.duo": "iPad와 iPhone에서의 Placr 위치 변경 화면",
       "alt.place": "위치 변경 패널",
       "alt.map": "지도에서 장소 고르기",
-      "alt.sync": "iPhone 화면 상단 클로즈업: iCloud 동기화 상태"
+      "alt.sync": "iPhone 화면 상단 클로즈업: 쓰기 기록"
     }
     /* LANGS-APPEND-POINT */
   };
 
   var SUPPORTED = ["zh-Hans", "zh-Hant", "zh-HK", "ja", "en", "de", "es", "fr", "it", "pt-BR", "ko"];
   var currentLang = "zh-Hans";
+  var SHOT_VER = "?v=20261126d";
 
   function detectLang() { return PlacrRouting.readLanguage(); }
 
   function flowCompareSrc(code, after) {
-    return "assets/home/" + code + "/compare-" + (after ? "history" : "confirm") + ".webp";
+    return "assets/home/" + code + "/compare-" + (after ? "history" : "confirm") + ".webp" + SHOT_VER;
   }
 
   function applyLang(lang, updateURL = false) {
@@ -1588,10 +1754,10 @@
       var sourceEl = respPictures[p].querySelector("source");
       var imgEl = respPictures[p].querySelector("img");
       if (sourceEl) {
-        sourceEl.setAttribute("srcset", "assets/home/" + code + "/" + prefix + "-phone.webp");
+        sourceEl.setAttribute("srcset", "assets/home/" + code + "/" + prefix + "-phone.webp" + SHOT_VER);
       }
       if (imgEl) {
-        imgEl.setAttribute("src", "assets/home/" + code + "/" + prefix + "-duo.webp");
+        imgEl.setAttribute("src", "assets/home/" + code + "/" + prefix + "-duo.webp" + SHOT_VER);
       }
     }
 
@@ -1600,16 +1766,25 @@
     for (var s = 0; s < singleShots.length; s++) {
       var fileName = singleShots[s].getAttribute("data-single-shot");
       if (fileName) {
-        singleShots[s].setAttribute("src", "assets/home/" + code + "/" + fileName);
+        singleShots[s].setAttribute("src", "assets/home/" + code + "/" + fileName + SHOT_VER);
       }
     }
 
-    /* 3. 确认/记录交互开关卡：按当前开关状态取对应语种的图片 */
+    /* 3. 确认/记录分段切换舞台：按当前选中页签取对应语种的图片、说明与 alt */
     var flowCard = document.querySelector("[data-flow-compare]");
     if (flowCard) {
       var after = flowCard.classList.contains("is-after");
       var compareImg = flowCard.querySelector("[data-compare-img]");
-      if (compareImg) compareImg.setAttribute("src", flowCompareSrc(code, after));
+      var compareNote = flowCard.querySelector("[data-compare-note]");
+      if (compareImg) {
+        compareImg.setAttribute("src", flowCompareSrc(code, after));
+        var dynamicAlt = dict[after ? "alt.after" : "alt.before"];
+        if (dynamicAlt) compareImg.setAttribute("alt", dynamicAlt);
+      }
+      if (compareNote) {
+        var noteText = dict[after ? "compare.noteAfter" : "compare.noteBefore"];
+        if (noteText) compareNote.textContent = noteText;
+      }
       var preload = new Image();
       preload.src = flowCompareSrc(code, !after);
     }
@@ -1636,36 +1811,76 @@
     PlacrRouting.rememberLanguage(code, updateURL);
   }
 
-  /* ---------- 确认写入 / 写入记录 交互开关 ---------- */
+  /* ---------- 确认写入 / 写入记录 分段切换舞台 ---------- */
   function initFlowCompare() {
     var card = document.querySelector("[data-flow-compare]");
     if (!card) return;
 
-    var switchBtn = card.querySelector("[data-flow-switch]");
+    var btnBefore = card.querySelector('[data-segment-btn="before"]');
+    var btnAfter = card.querySelector('[data-segment-btn="after"]');
+    var tablist = card.querySelector('[role="tablist"]');
     var stage = card.querySelector("[data-compare-stage]");
+    var panel = card.querySelector('[role="tabpanel"]');
     var mainImg = card.querySelector("[data-compare-img]");
-    var modeBefore = card.querySelector("[data-mode-before]");
-    var modeAfter = card.querySelector("[data-mode-after]");
+    var noteEl = card.querySelector("[data-compare-note]");
 
     var preload = new Image();
     preload.src = flowCompareSrc(currentLang, true);
 
     function setAfterMode(enabled) {
+      var dict = COPY[currentLang] || COPY["en"];
       card.classList.toggle("is-after", enabled);
-      if (switchBtn) {
-        switchBtn.setAttribute("aria-checked", enabled ? "true" : "false");
+
+      if (btnBefore) {
+        btnBefore.classList.toggle("is-active", !enabled);
+        btnBefore.setAttribute("aria-selected", enabled ? "false" : "true");
+        btnBefore.tabIndex = enabled ? -1 : 0;
       }
-      if (mainImg) mainImg.setAttribute("src", flowCompareSrc(currentLang, enabled));
-      if (modeBefore) modeBefore.classList.toggle("active", !enabled);
-      if (modeAfter) modeAfter.classList.toggle("active", enabled);
+      if (btnAfter) {
+        btnAfter.classList.toggle("is-active", enabled);
+        btnAfter.setAttribute("aria-selected", enabled ? "true" : "false");
+        btnAfter.tabIndex = enabled ? 0 : -1;
+      }
+      var selectedTab = enabled ? btnAfter : btnBefore;
+      if (panel && selectedTab) panel.setAttribute("aria-labelledby", selectedTab.id);
+      if (mainImg) {
+        mainImg.setAttribute("src", flowCompareSrc(currentLang, enabled));
+        var altText = dict[enabled ? "alt.after" : "alt.before"];
+        if (altText) mainImg.setAttribute("alt", altText);
+      }
+      if (noteEl) {
+        var noteText = dict[enabled ? "compare.noteAfter" : "compare.noteBefore"];
+        if (noteText) noteEl.textContent = noteText;
+      }
     }
 
     function toggle() {
       setAfterMode(!card.classList.contains("is-after"));
     }
 
-    if (switchBtn) {
-      switchBtn.addEventListener("click", toggle);
+    setAfterMode(card.classList.contains("is-after"));
+    if (btnBefore) {
+      btnBefore.addEventListener("click", function () { setAfterMode(false); });
+      btnBefore.addEventListener("focus", function () { setAfterMode(false); });
+    }
+    if (btnAfter) {
+      btnAfter.addEventListener("click", function () { setAfterMode(true); });
+      btnAfter.addEventListener("focus", function () { setAfterMode(true); });
+    }
+    if (tablist && btnBefore && btnAfter) {
+      var tabs = [btnBefore, btnAfter];
+      tablist.addEventListener("keydown", function (ev) {
+        var index = tabs.indexOf(document.activeElement);
+        if (index < 0) return;
+        var target;
+        if (ev.key === "ArrowRight") target = (index + 1) % tabs.length;
+        else if (ev.key === "ArrowLeft") target = (index + tabs.length - 1) % tabs.length;
+        else if (ev.key === "Home") target = 0;
+        else if (ev.key === "End") target = tabs.length - 1;
+        else return;
+        ev.preventDefault();
+        tabs[target].focus();
+      });
     }
     if (stage) {
       stage.addEventListener("click", toggle);
@@ -1678,6 +1893,111 @@
     }
   }
 
+  /* ---------- 移动端汉堡抽屉导航与桌面滚动高亮 ---------- */
+  function initMobileNav() {
+    var header = document.querySelector("[data-global-nav]");
+    var toggleBtn = document.querySelector("[data-nav-toggle]");
+    var menu = document.querySelector("[data-nav-menu]");
+    if (!header || !toggleBtn || !menu) return;
+
+    var compact = window.matchMedia("(max-width: 1280px)");
+    function setOpen(open) {
+      if (!open && compact.matches && menu.contains(document.activeElement)) {
+        toggleBtn.focus();
+      }
+      header.classList.toggle("is-menu-open", open);
+      toggleBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      menu.inert = compact.matches && !open;
+    }
+    setOpen(false);
+
+    toggleBtn.addEventListener("click", function () {
+      setOpen(!header.classList.contains("is-menu-open"));
+    });
+
+    menu.addEventListener("click", function (ev) {
+      if (ev.target && ev.target.closest("a")) {
+        setOpen(false);
+      }
+    });
+
+    document.addEventListener("click", function (ev) {
+      if (!header.classList.contains("is-menu-open")) return;
+      if (!header.contains(ev.target)) {
+        setOpen(false);
+      }
+    });
+
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && header.classList.contains("is-menu-open")) {
+        setOpen(false);
+        toggleBtn.focus();
+      }
+    });
+
+    document.addEventListener("focusin", function (ev) {
+      if (!header.contains(ev.target)) setOpen(false);
+    });
+
+    compact.addEventListener("change", function () { setOpen(false); });
+  }
+
+  function initNavSpy() {
+    if (!("IntersectionObserver" in window)) return;
+    var navLinks = document.querySelectorAll("[data-nav-link]");
+    if (!navLinks.length) return;
+
+    var linkMap = {};
+    var sections = [];
+    for (var i = 0; i < navLinks.length; i++) {
+      var href = navLinks[i].getAttribute("href");
+      if (href && href.charAt(0) === "#") {
+        var sec = document.getElementById(href.slice(1));
+        if (sec) {
+          linkMap[sec.id] = navLinks[i];
+          sections.push(sec);
+        }
+      }
+    }
+    if (!sections.length) return;
+
+    function setActive(id) {
+      for (var k = 0; k < navLinks.length; k++) {
+        navLinks[k].classList.toggle("is-active", navLinks[k] === linkMap[id]);
+      }
+    }
+
+    var spy;
+    var resizeFrame;
+    function observeSections() {
+      if (spy) spy.disconnect();
+      // IntersectionObserver 的百分比上下边距也按宽度算；这里需要视口高度。
+      var height = document.documentElement.clientHeight;
+      var visible = {};
+      spy = new IntersectionObserver(
+        function (entries) {
+          for (var e = 0; e < entries.length; e++) {
+            visible[entries[e].target.id] = entries[e].isIntersecting;
+          }
+          // 回滚时上一节可能一直在观察区内；下一节退出也要重新选中它。
+          var active;
+          for (var s = 0; s < sections.length; s++) {
+            if (visible[sections[s].id]) active = sections[s].id;
+          }
+          setActive(active);
+        },
+        { rootMargin: -Math.round(height * 0.24) + "px 0px " +
+            -Math.round(height * 0.62) + "px 0px", threshold: 0 }
+      );
+      for (var s = 0; s < sections.length; s++) spy.observe(sections[s]);
+    }
+    observeSections();
+    window.addEventListener("resize", function () {
+      window.cancelAnimationFrame(resizeFrame);
+      resizeFrame = window.requestAnimationFrame(observeSections);
+    });
+  }
+
   /* ---------- 章节元素错峰入场 ---------- */
   function initReveal() {
     var groups = document.querySelectorAll(".sec .inner");
@@ -1685,7 +2005,7 @@
 
     for (var g = 0; g < groups.length; g++) {
       var items = groups[g].querySelectorAll(
-        ".sec-head-wrap, .bento-crop-card, .step-card, .single-phone-showcase, .sample-card, .albums-hero-block, .offline-bento-banner, .tier-card, .privacy-pill-banner, .faq-card, .app-link-card, .cta-banner"
+        ".sec-head-wrap, .bento-crop-card, .step-card, .single-phone-showcase, .sample-card, .albums-hero-block, .offline-bento-banner, .tier-card, .privacy-vault-card, .faq-card, .app-link-card, .cta-banner"
       );
       for (var i = 0; i < items.length; i++) {
         items[i].classList.add("reveal");
@@ -1721,6 +2041,8 @@
   var initialLang = detectLang();
   applyLang(initialLang);
   initFlowCompare();
+  initMobileNav();
+  initNavSpy();
   initReveal();
 
   var selectEl = document.querySelector("[data-language-select]");

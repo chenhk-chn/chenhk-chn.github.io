@@ -2,24 +2,20 @@
 (function (root) {
   "use strict";
   var SUPPORTED = ["zh-Hans", "zh-Hant", "zh-HK", "ja", "en", "de", "es", "fr", "it", "pt-BR", "ko"];
-  function normalize(raw) {
-    var value = String(raw || "").toLowerCase();
-    if (!value) return "en";
-    if (/^zh-(hant-hk|hk|mo)/.test(value)) return "zh-HK";
-    if (/^zh-(hant|tw)/.test(value)) return "zh-Hant";
-    if (/^zh/.test(value)) return "zh-Hans";
-    if (/^ja/.test(value)) return "ja";
-    if (/^ko/.test(value)) return "ko";
-    if (/^pt/.test(value)) return "pt-BR";
-    if (/^de/.test(value)) return "de";
-    if (/^es/.test(value)) return "es";
-    if (/^fr/.test(value)) return "fr";
-    if (/^it/.test(value)) return "it";
-    // Fall back to the closest supported prefix before defaulting to English.
-    for (var i = 0; i < SUPPORTED.length; i++) {
-      if (value === SUPPORTED[i].toLowerCase()) return SUPPORTED[i];
+  function matchLanguage(raw) {
+    var parts = String(raw || "").trim().replace(/_/g, "-").toLowerCase().split("-");
+    var language = parts[0];
+    if (language === "zh") {
+      if (parts.indexOf("hans") !== -1) return "zh-Hans";
+      if (parts.indexOf("hk") !== -1 || parts.indexOf("mo") !== -1) return "zh-HK";
+      if (parts.indexOf("hant") !== -1 || parts.indexOf("tw") !== -1) return "zh-Hant";
+      return "zh-Hans";
     }
-    return "en";
+    if (language === "pt") return "pt-BR";
+    return SUPPORTED.indexOf(language) !== -1 ? language : null;
+  }
+  function normalize(raw) {
+    return matchLanguage(raw) || "en";
   }
   function readLanguage() {
     var query = new URLSearchParams(location.search).get("lang");
@@ -47,5 +43,5 @@
     var region = /^(cn|hk|tw|us|gb|au|ca|jp|kr|fr|de|es|it|br)$/.test(country || "") ? country + "/" : "";
     return "https://apps.apple.com/" + region + "app/id6799345303";
   }
-  root.PlacrRouting = { normalize: normalize, readLanguage: readLanguage, rememberLanguage: rememberLanguage, storeURL: storeURL };
+  root.PlacrRouting = { matchLanguage: matchLanguage, normalize: normalize, readLanguage: readLanguage, rememberLanguage: rememberLanguage, storeURL: storeURL };
 })(typeof window !== "undefined" ? window : globalThis);

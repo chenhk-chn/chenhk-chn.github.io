@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)">
 <meta name="apple-itunes-app" content="app-id=6799345303">
 <title>在 App Store 查看 Placr</title>
 <meta name="description" content="前往你所在国家或地区的 App Store 查看 Placr（适用于 Mac、iPhone 与 iPad）。">
@@ -14,15 +15,37 @@
 <link rel="apple-touch-icon" href="assets/icon-512.png">
 <style>
   :root {
-    color-scheme: light;
-    --bg: #ffffff;
-    --card: #f5f5f7;
-    --pill: rgba(0, 0, 0, 0.05);
-    --ink: #1d1d1f;
-    --muted: #6e6e73;
-    --accent: #0066cc;
+    color-scheme: light dark;
+    --bg: #fbfbfd;
+    --card: #f3f6fb;
+    --pill: #ffffff;
+    --ink: #141923;
+    --muted: #525e71;
+    --accent: #0062c4;
     --accent-strong: #0071e3;
-    --border: rgba(0, 0, 0, 0.08);
+    --accent-hover: #0077ed;
+    --border: rgba(15, 28, 46, 0.09);
+    --glow: rgba(0, 113, 227, 0.09);
+    --topo: rgba(0, 82, 174, 0.06);
+    --highlight: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+    --shadow: 0 2px 6px rgba(15, 28, 46, 0.04), 0 20px 44px -12px rgba(15, 28, 46, 0.09);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b0f17;
+      --card: #141c2b;
+      --pill: #1b263b;
+      --ink: #f1f5fb;
+      --muted: #9aa7bc;
+      --accent: #56a8ff;
+      --accent-strong: #0a84ff;
+      --accent-hover: #3399ff;
+      --border: rgba(255, 255, 255, 0.10);
+      --glow: rgba(10, 132, 255, 0.16);
+      --topo: rgba(86, 168, 255, 0.08);
+      --highlight: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      --shadow: 0 4px 12px rgba(0, 0, 0, 0.35), 0 26px 56px -14px rgba(0, 0, 0, 0.55);
+    }
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -33,18 +56,29 @@
     justify-content: center;
     padding: 24px;
     background-color: var(--bg);
+    background-image: radial-gradient(ellipse 64% 48% at 50% 24%, var(--glow) 0%, transparent 72%);
     color: var(--ink);
     font: 16px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
-    "PingFang SC", "PingFang TC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif;
+      "PingFang SC", "PingFang TC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif;
     -webkit-font-smoothing: antialiased;
     overflow-x: hidden;
   }
+  .bg-topo {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    color: var(--topo);
+    z-index: 0;
+  }
+  .bg-topo svg { width: 100%; height: 100%; }
   .card {
     position: relative;
     z-index: 1;
     width: 100%;
-    max-width: 460px;
+    max-width: 472px;
     background: var(--card);
+    border: 1px solid var(--border);
+    box-shadow: var(--highlight), var(--shadow);
     border-radius: 28px;
     padding: 40px 32px 32px;
     text-align: center;
@@ -55,12 +89,12 @@
     border-radius: 18px;
     margin: 0 auto 20px;
     display: block;
-    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.14);
+    box-shadow: 0 10px 26px rgba(15, 28, 46, 0.16), 0 0 0 1px rgba(255, 255, 255, 0.3);
   }
   h1 {
     font-size: 26px;
-    font-weight: 700;
-    letter-spacing: -0.02em;
+    font-weight: 750;
+    letter-spacing: -0.022em;
     margin-bottom: 8px;
   }
   .status {
@@ -74,7 +108,7 @@
     justify-content: center;
     gap: 10px;
     width: 100%;
-    min-height: 50px;
+    min-height: 52px;
     padding: 0 24px;
     border-radius: 980px;
     background: var(--accent-strong);
@@ -82,10 +116,10 @@
     font-size: 16px;
     font-weight: 600;
     text-decoration: none;
-    box-shadow: 0 6px 18px rgba(0, 113, 227, 0.24);
+    box-shadow: 0 6px 20px rgba(0, 113, 227, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.22);
     transition: transform 0.15s ease, background-color 0.15s ease;
   }
-  .btn:hover { background: #0077ed; }
+  .btn:hover { background: var(--accent-hover); transform: translateY(-1px); }
   .btn:active { transform: scale(0.97); }
   .btn svg { width: 18px; height: 18px; fill: currentColor; }
   .regions-label {
@@ -106,7 +140,7 @@
     min-height: 44px;
     padding: 0 14px;
     border-radius: 980px;
-    background: #ffffff;
+    background: var(--pill);
     border: 1px solid var(--border);
     color: var(--ink);
     font-size: 13px;
@@ -121,11 +155,13 @@
     color: #fff;
   }
   .back {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
     margin-top: 24px;
     padding-block: 10px;
     min-height: 44px;
     font-size: 14px;
+    font-weight: 500;
     color: var(--accent);
     text-decoration: none;
   }
@@ -135,10 +171,17 @@
 </style>
 </head>
 <body>
+  <div class="bg-topo" aria-hidden="true">
+    <svg viewBox="0 0 1200 800" fill="none" preserveAspectRatio="xMidYMid slice">
+      <path d="M-80 280C220 140 520 140 820 260C980 325 1120 310 1280 230" stroke="currentColor" stroke-width="1.1"/>
+      <path d="M-60 400C260 250 560 250 860 370C1010 430 1140 415 1280 340" stroke="currentColor" stroke-width="1"/>
+      <path d="M-40 520C300 370 600 370 900 485C1040 540 1160 525 1280 460" stroke="currentColor" stroke-width="0.9"/>
+    </svg>
+  </div>
   <main class="card">
     <img class="icon" src="assets/icon-256.png" width="76" height="76" alt="Placr">
     <h1 id="title">查看 Placr</h1>
-    <p class="status" id="status">点按按钮前往 App Store，或选择其他地区商店</p>
+    <p class="status" id="status">适用于 Mac、iPhone 与 iPad · 点按下方按钮前往 App Store</p>
 
     <a class="btn" id="primary-btn" href="https://apps.apple.com/app/id6799345303">
       <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -165,7 +208,7 @@
     <a class="back" id="back-link" href="index.html">← 返回 Placr 官网</a>
   </main>
 
-  <script src="assets/site-routing.js?v=20261022"></script>
+  <script src="assets/site-routing.js?v=20261127"></script>
   <script>
   (function () {
     var UI_COPY = {

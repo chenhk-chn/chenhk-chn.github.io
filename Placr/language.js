@@ -1,37 +1,5 @@
 (() => {
-  const supported = [
-    "zh-Hans", "zh-Hant", "zh-HK", "ja", "en",
-    "de", "es", "fr", "it", "pt-BR", "ko",
-  ];
-  const aliases = {
-    "zh-CN": "zh-Hans",
-    "zh-SG": "zh-Hans",
-    "zh-TW": "zh-Hant",
-    "zh-MO": "zh-HK",
-    "en-US": "en",
-    "en-GB": "en",
-    "pt-PT": "pt-BR",
-  };
-
-  function normalizeLanguage(value) {
-    if (!value) return null;
-    if (supported.includes(value)) return value;
-    if (aliases[value]) return aliases[value];
-
-    const lower = value.toLowerCase();
-    if (lower.startsWith("zh-hk") || lower.startsWith("zh-mo")) return "zh-HK";
-    if (lower.startsWith("zh-tw") || lower.includes("hant")) return "zh-Hant";
-    if (lower.startsWith("zh")) return "zh-Hans";
-    if (lower.startsWith("ja")) return "ja";
-    if (lower.startsWith("en")) return "en";
-    if (lower.startsWith("de")) return "de";
-    if (lower.startsWith("es")) return "es";
-    if (lower.startsWith("fr")) return "fr";
-    if (lower.startsWith("it")) return "it";
-    if (lower.startsWith("pt")) return "pt-BR";
-    if (lower.startsWith("ko")) return "ko";
-    return null;
-  }
+  const normalizeLanguage = PlacrRouting.matchLanguage;
 
   function browserLanguage() {
     for (const value of navigator.languages || [navigator.language]) {
@@ -66,8 +34,16 @@
     }
   }
 
+  function storedLanguage() {
+    try {
+      return normalizeLanguage(window.localStorage.getItem("placr.lang"));
+    } catch {
+      return null;
+    }
+  }
+
   let activeLanguage =
-    hashLanguage() || queryLanguage() || browserLanguage();
+    hashLanguage() || queryLanguage() || storedLanguage() || browserLanguage();
 
   function localizedTarget(link, language) {
     const base = link.dataset.localizedLink;
@@ -77,6 +53,10 @@
   function showLanguage(language, updateHash = false) {
     activeLanguage = normalizeLanguage(language) || "en";
     document.documentElement.lang = activeLanguage;
+
+    try {
+      window.localStorage.setItem("placr.lang", activeLanguage);
+    } catch {}
 
     document.querySelectorAll("[data-language]").forEach((panel) => {
       const isActive = panel.dataset.language === activeLanguage;
