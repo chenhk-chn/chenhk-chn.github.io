@@ -65,10 +65,14 @@
     tabs.forEach((tab, index) => {
       tab.addEventListener("click", () => activate(tab.dataset.stageTab));
       tab.addEventListener("keydown", event => {
-        if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
+        let nextIndex = null;
+        if (event.key === "ArrowRight") nextIndex = (index + 1) % tabs.length;
+        else if (event.key === "ArrowLeft") nextIndex = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === "Home") nextIndex = 0;
+        else if (event.key === "End") nextIndex = tabs.length - 1;
+        if (nextIndex === null) return;
         event.preventDefault();
-        const delta = event.key === "ArrowRight" ? 1 : -1;
-        const next = tabs[(index + delta + tabs.length) % tabs.length];
+        const next = tabs[nextIndex];
         activate(next.dataset.stageTab);
         next.focus();
       });
