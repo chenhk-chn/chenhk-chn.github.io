@@ -1,22 +1,198 @@
-<!doctype html><html lang="zh-Hans">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Credr 隐私说明"><title>隐私 · Credr</title><link rel="stylesheet" href="style.css"><script defer src="language.js"></script></head>
-<body><a class="skip" href="#main">跳到正文 / Skip to content</a><div class="wrap">
-<header class="site-bar"><a class="wordmark" href="index.html" data-localized-link="index.html">Credr</a><nav><a href="index.html" data-localized-link="index.html">首页 / Home</a><a href="support.html" data-localized-link="support.html">帮助 / Help</a></nav><select data-language-select aria-label="Language / 语言"><option value="zh-Hans">简体中文</option><option value="en">English</option></select></header>
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Credr 隐私说明：Apple 钥匙串隔离存储、双端远程审批密码学边界与本机调用记录。">
+<title>隐私说明 · Credr</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23f7faf7'/%3E%3Cpath d='M26 12c-7 0-10 4-10 10v4c0 4-2 6-6 6 4 0 6 2 6 6v4c0 6 3 10 10 10' fill='none' stroke='%2313755c' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M38 12c7 0 10 4 10 10v4c0 4 2 6 6 6-4 0-6 2-6 6v4c0 6-3 10-10 10' fill='none' stroke='%236dc27d' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='27.5' r='5.5' fill='%230d4e40'/%3E%3Cpath d='M29.2 31.5h5.6l1.8 10.5a1.5 1.5 0 0 1-1.5 1.8h-6.2a1.5 1.5 0 0 1-1.5-1.8z' fill='%230d4e40'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script defer src="language.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文 / Skip to content</a>
+<div class="wrap">
+<header class="site-bar">
+  <a class="wordmark" href="index.html" data-localized-link="index.html">
+    <svg class="brand-icon" viewBox="0 0 64 64" aria-hidden="true">
+      <defs>
+        <linearGradient id="brace-l" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#2ca88b"/>
+          <stop offset="100%" stop-color="#0d634f"/>
+        </linearGradient>
+        <linearGradient id="brace-r" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#b2df87"/>
+          <stop offset="55%" stop-color="#359678"/>
+          <stop offset="100%" stop-color="#8ed27b"/>
+        </linearGradient>
+      </defs>
+      <rect width="64" height="64" rx="15" fill="#f7faf7"/>
+      <path d="M26.5 13c-6.8 0-9.5 3.8-9.5 9.6v3.8c0 3.6-2.1 5.6-5.8 5.6 3.7 0 5.8 2 5.8 5.6v3.8c0 5.8 2.7 9.6 9.5 9.6" fill="none" stroke="url(#brace-l)" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M37.5 13c6.8 0 9.5 3.8 9.5 9.6v3.8c0 3.6 2.1 5.6 5.8 5.6-3.7 0-5.8 2-5.8 5.6v3.8c0 5.8-2.7 9.6-9.5 9.6" fill="none" stroke="url(#brace-r)" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="32" cy="27.5" r="5.3" fill="#0d4e40"/>
+      <path d="M29.3 31.3h5.4l1.9 10.2a1.6 1.6 0 0 1-1.6 1.9h-6a1.6 1.6 0 0 1-1.6-1.9z" fill="#0d4e40"/>
+    </svg>
+    <span>Credr</span>
+  </a>
+  <nav aria-label="Main navigation">
+    <a href="index.html" data-localized-link="index.html"><span class="l-zh">首页</span><span class="l-en">Home</span></a>
+    <a href="download.html" data-localized-link="download.html"><span class="l-zh">获取</span><span class="l-en">Get</span></a>
+    <a href="support.html" data-localized-link="support.html"><span class="l-zh">帮助</span><span class="l-en">Support</span></a>
+    <a href="privacy.html" data-localized-link="privacy.html" aria-current="page"><span class="l-zh">隐私</span><span class="l-en">Privacy</span></a>
+  </nav>
+  <div class="lang-switch" role="group" aria-label="Language / 语言">
+    <button type="button" class="lang-btn" data-lang-btn="zh-Hans" aria-pressed="true">简中</button>
+    <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
 <main id="main" tabindex="-1">
-<article class="article" data-language="zh-Hans" data-title="隐私 · Credr"><p class="eyebrow">PRIVACY / 2026-11-03</p><h1>隐私说明</h1><p class="lede">Credr 不设用户账户、广告或分析后端。凭据由 Apple 钥匙串存储，调用记录留在本机。</p>
-<h2>凭据保存在哪里？</h2><p>你加入 Credr 的值保存在其 synchronizable Data Protection Keychain 记录中，包含引用、显示名称、类型、备注和分组。iCloud 钥匙串同步由 Apple 提供，取决于账户与设备设置。Credr 不读取 Apple“密码”或其他应用的完整钥匙串，不确认远端同步完成时间。</p>
-<h2>什么时候会读取明文？</h2><p>显示、复制、加载当前值、CLI 原始导出和环境交付均先请求系统身份验证；若你在设置中主动开启受批会话，一次验证可为当次批准的密钥集合开启有时限的复用窗口，本机仅记录会话范围与令牌摘要（不含密钥值或原始令牌），可随时一键结束。环境变量与原始输出是明文，获准目标程序可以读取和传播，剪贴板管理器、工具日志或 Agent 捕获也可能保留内容。Credr 不代理业务请求，也不能保证下游输出脱敏。</p>
-<h2>调用记录包含什么？</h2><p>启用时最多保留 500 条本机请求：时间、调用方自报名称/环境、理由、观察到的直接父进程名/PID（或 Credr App）、动作、合法引用和结果/退出码。记录不含密钥值、子程序参数、环境变量、输入路径或备注。调用方和理由是有意保留的文字，使用者不得在其中填写密钥。记录可关闭并清空，不由 Credr 同步，不验证 Agent 身份，也不是防篡改日志。</p>
-<h2>文件、诊断和连接</h2><p>导入读取用户所选或明确授权的文件。访问诊断不读取值，但可能含本机 App 路径、版本、签名和共享组。App 不自动安装 Skill 或修改 PATH；用户复制说明后，Agent 可按授权安装随包文档。</p>
-<h2>删除与支持</h2><p>删除凭据可能通过 iCloud 钥匙串传播到其他设备，且不能由 Credr 撤销。卸载不保证删除 Keychain 记录。你主动发送的支持邮件由邮箱服务处理；请勿发送真实密钥。联系：<a href="mailto:imhccn@gmail.com">imhccn@gmail.com</a>。</p>
-<h2>这个网站</h2><p>本网站不使用分析脚本、跟踪 Cookie 或外部字体服务。语言选择保留在 URL。托管服务提供商可能按自身政策处理基础访问日志。站外链接按各自政策处理。</p>
-</article>
-<article class="article" data-language="en" data-title="Privacy · Credr" hidden><p class="eyebrow">PRIVACY / 2026-11-03</p><h1>Privacy</h1><p class="lede">No Credr accounts, ads or analytics backend. Credentials live in Apple Keychain. Request history stays on your Mac.</p>
-<h2>Credential storage</h2><p>Values you add to Credr use its own synchronizable Data Protection Keychain records, with references, display names, types, notes and groups. Apple manages iCloud Keychain sync according to your settings. Credr does not browse Apple Passwords or other apps' private records and cannot verify per-entry remote completion.</p>
-<h2>Plaintext release</h2><p>Display, copy, loading, raw export and environment delivery require system verification first; if you opt in to session grants in Settings, one approval can open a bounded reuse window for that exact credential set, storing only session bounds and a token digest locally (never secret values or raw tokens) with one-click revocation. Approved tools can read and propagate plaintext. Clipboard managers, tool logs and agent capture may retain it. Credr does not proxy business requests or guarantee downstream output redaction.</p>
-<h2>Local history</h2><p>When enabled, up to 500 requests retain time, self-declared caller/environment and purpose, observed direct parent process/PID or Credr App, action, validated references and outcome/exit code. Values, child arguments, environment variables, input paths and notes are excluded. Never put secrets in caller/purpose text. History can be disabled/cleared. It is not synchronized by Credr, tamper-proof or authenticated agent identity.</p>
-<h2>Imports, diagnostics and setup</h2><p>Imports read selected or explicitly approved files. Metadata-only diagnostics may include app paths, versions, signing facts and the access group. The app does not install Skills or change PATH. Your agent may install bundled documentation after your request.</p>
-<h2>Deletion and support</h2><p>Deleting credentials may propagate through iCloud Keychain and cannot be undone in Credr. Uninstalling does not guarantee deletion of Keychain entries. Email you choose to send is handled by the email provider. Do not send real keys. Contact <a href="mailto:imhccn@gmail.com">imhccn@gmail.com</a>.</p>
-<h2>This website</h2><p>No analytics scripts, tracking cookies or external font services. Language choices remain in the URL. The hosting provider may process basic access logs under its own policy. External links have their own policies.</p>
-</article></main>
-<footer><span>© 2026 Credr</span><nav><a href="support.html" data-localized-link="support.html">Support</a><a href="mailto:imhccn@gmail.com">Contact</a></nav></footer></div></body></html>
+<div data-language="zh-Hans" data-title="隐私说明 · Credr">
+  <section class="page-hero">
+    <p class="eyebrow">PRIVACY / 2026-11-26</p>
+    <h1>隐私与使用边界。</h1>
+    <p class="lede">Credr 不设开发者账户体系、广告 SDK 或遥测分析后端。你的凭据保存在 Apple 钥匙串与你本人的 iCloud 私有空间中，调用记录仅留在本机。</p>
+  </section>
+
+  <div class="summary-grid" aria-label="隐私要点概览">
+    <div class="summary-tile">
+      <p class="eyebrow">01 / KEYCHAIN</p>
+      <h3>专属钥匙串隔离</h3>
+      <p>仅访问加入 Credr 共享组的条目，绝不读取 Apple“密码”或其他应用的私有记录。</p>
+    </div>
+    <div class="summary-tile">
+      <p class="eyebrow">02 / VERIFICATION</p>
+      <h3>先验证后解封</h3>
+      <p>查看、复制与命令行交付均经生物识别或受边界约束的授权窗口控制。</p>
+    </div>
+    <div class="summary-tile">
+      <p class="eyebrow">03 / REMOTE RELAY</p>
+      <h3>本人 iCloud 私有中继</h3>
+      <p>跨设备审批仅经你本人的 CloudKit 私有区，P-256 签名绑定，后续锁屏放行零明文传输。</p>
+    </div>
+    <div class="summary-tile">
+      <p class="eyebrow">04 / ZERO TRACKING</p>
+      <h3>零分析 · 零遥测</h3>
+      <p>应用与官网均无第三方统计、广告标识符、跟踪 Cookie 或外部字体请求。</p>
+    </div>
+  </div>
+
+  <div class="prose-stack">
+    <section class="prose-card">
+      <h2>1. 凭据保存在哪里？</h2>
+      <p>你主动添加到 Credr 的密钥与文件凭据保存在其专属 synchronizable Data Protection Keychain 记录中，包含稳定引用名、显示名称、类型、分组和备注。iCloud 钥匙串同步由 Apple 系统提供，取决于你的 Apple 账户与设备设置。Credr 不读取 Apple“密码”或其他应用的完整钥匙串，也无法核实单条记录的远端同步到达时间。</p>
+    </section>
+
+    <section class="prose-card">
+      <h2>2. 明文释放、受批会话与值守授权</h2>
+      <p>界面显示、复制、编辑加载当前值、CLI 原始导出（<code>get --stdout</code>）与环境交付（<code>credr-launch</code> / <code>run --env</code>）默认均先请求系统身份验证。</p>
+      <p>若你在设置中主动启用复用能力：<strong>受批会话</strong>（<code>--session</code>）可为当次批准的凭据集合开启有时限的复用窗口；<strong>值守授权</strong>（<code>--grant</code>）须经首次显式确认，并锁定目标可执行文件 SHA-256 摘要、凭据范围、次数配额与到期时间。本机元数据仅保存窗口范围与令牌摘要，不以明文落盘密钥值或原始令牌，且在凭据修改、删除或点击结束时立即失效。</p>
+      <p>环境变量与标准输出本质上是明文，获准运行的目标程序可以读取、打印或转发该值；剪贴板管理器、终端日志或 Agent 上下文捕获也可能保留内容。Credr 不代理业务 API 请求，也不承诺下游程序输出自动脱敏。</p>
+    </section>
+
+    <section class="prose-card">
+      <h2>3. 跨设备远程审批与本地加密镜像</h2>
+      <p>当你在 Mac 与 iPhone / iPad 上启用远程审批时，设备注册公钥、审批请求、签名回执与紧急熔断信号通过你本人 Apple 账户下的 <strong>CloudKit 私有数据库</strong>与 Apple 推送通知服务（APNs）传输，开发者服务器无法访问。</p>
+      <p>每台配对设备使用硬件支持的 P-256 密钥对签名核验身份。当锁屏 Mac 首次需要某条尚未建立本机镜像的凭据时，审批设备会使用临时密钥协商以端到端加密（E2EE）回填并写入 Mac 本机加密镜像；此后锁屏远程放行仅在 CloudKit 中传递<strong>不含密钥明文的签名回执</strong>。在任一端触发“紧急熔断”可跨设备吊销活动会话、值守授权并清除本地加密镜像。</p>
+    </section>
+
+    <section class="prose-card">
+      <h2>4. 本机调用记录</h2>
+      <p>启用调用记录时，Mac 本机最多保留最近 500 条请求元数据：时间戳、调用方自报名称与环境、声明理由、观察到的直接父进程名与 PID（或 Credr 应用本身）、审批方式、动作类型、合法引用名以及退出结果。记录绝不写入密钥值、子进程命令行参数、环境变量值、输入文件路径或凭据备注。</p>
+      <p>由于调用方名称与理由会被保留用于审计展示，请勿在 <code>--caller</code> 或 <code>--reason</code> 中填写敏感内容。调用记录可随时关闭并清空，不由 Credr 跨设备同步，不代表防篡改审计日志，也不构成对 Agent 真实身份的密码学认证。</p>
+    </section>
+
+    <section class="prose-card">
+      <h2>5. 文件导入、诊断、删除与支持</h2>
+      <p>文件导入仅读取你在系统文件面板中主动选择或明确授权的文件。复制访问诊断不会读取任何密钥值，但可能包含本机应用路径、版本号、签名团队标识与钥匙串访问组名称。App 不会自行修改 <code>PATH</code> 或静默写入用户目录；仅在你复制说明并授权后由 Agent 安装随包文档。</p>
+      <p>删除凭据可能经由 iCloud 钥匙串同步传播至同一账户的其他设备，且无法由 Credr 撤销；直接卸载应用不保证清除系统钥匙串中的已有条目。你主动发送至 <a href="mailto:imhccn@gmail.com">imhccn@gmail.com</a> 的支持邮件由对应邮件服务商按其隐私政策处理，请勿在邮件中发送真实密钥。</p>
+    </section>
+
+    <section class="prose-card">
+      <h2>6. 关于本网站</h2>
+      <p>本网站为纯静态双语页面，不加载任何分析脚本、广告代码、跟踪 Cookie 或第三方字体 CDN。语言偏好仅保存在页面 URL 参数中。静态网页托管服务商可能基于安全与运维目的按自身政策处理基础 HTTP 访问日志。</p>
+    </section>
+  </div>
+</div>
+
+<div data-language="en" data-title="Privacy · Credr" hidden>
+  <section class="page-hero">
+    <p class="eyebrow">PRIVACY / 2026-11-26</p>
+    <h1>Privacy &amp; security boundaries.</h1>
+    <p class="lede">Credr has no developer-run accounts, ad SDKs, or telemetry analytics backend. Credentials stay in Apple Keychain and your own iCloud private storage; request history stays on your Mac.</p>
+  </section>
+
+  <div class="summary-grid" aria-label="Privacy highlights">
+    <div class="summary-tile">
+      <p class="eyebrow">01 / KEYCHAIN</p>
+      <h3>Isolated Keychain Group</h3>
+      <p>Accesses only items added to Credr’s group — never Apple Passwords or other apps’ private entries.</p>
+    </div>
+    <div class="summary-tile">
+      <p class="eyebrow">02 / VERIFICATION</p>
+      <h3>Verified Release</h3>
+      <p>Viewing, copying, and CLI delivery require biometry/password or bounded user-enabled windows.</p>
+    </div>
+    <div class="summary-tile">
+      <p class="eyebrow">03 / REMOTE RELAY</p>
+      <h3>Your iCloud Private Zone</h3>
+      <p>Remote approvals travel through your own CloudKit Private Database with P-256 hardware signatures.</p>
+    </div>
+    <div class="summary-tile">
+      <p class="eyebrow">04 / ZERO TRACKING</p>
+      <h3>Zero Telemetry</h3>
+      <p>Neither the apps nor this website use analytics scripts, tracking cookies, or external font CDNs.</p>
+    </div>
+  </div>
+
+  <div class="prose-stack">
+    <section class="prose-card">
+      <h2>1. Credential storage</h2>
+      <p>Secrets and file credentials you add to Credr are stored in its own synchronizable Data Protection Keychain records alongside references, display names, types, groups, and notes. Apple manages iCloud Keychain synchronization according to your Apple Account and device settings. Credr never browses Apple Passwords or other apps’ private Keychain items and cannot verify per-entry remote sync arrival times.</p>
+    </section>
+
+    <section class="prose-card">
+      <h2>2. Plaintext release, session windows, and standing grants</h2>
+      <p>Revealing, copying, loading existing values for editing, raw export (<code>get --stdout</code>), and environment delivery (<code>credr-launch</code> / <code>run --env</code>) require system verification by default.</p>
+      <p>When you opt in via Settings, <strong>session windows</strong> (<code>--session</code>) allow time-bounded reuse for the exact approved credential set, and <strong>standing grants</strong> (<code>--grant</code>) require explicit first-time consent pinned to the target executable’s SHA-256 digest, credential scope, use quota, and expiry. Only window bounds and token digests are recorded in metadata — never raw tokens or secret values — and windows automatically retire if a secret is modified or deleted.</p>
+      <p>Environment variables and standard output deliver plaintext to the approved target program, which can read and propagate it. Clipboard managers, terminal logs, or agent context capture may also retain output. Credr does not proxy business API calls or guarantee downstream output redaction.</p>
+    </section>
+
+    <section class="prose-card">
+      <h2>3. Cross-device remote approval and local encrypted mirror</h2>
+      <p>When remote approval is enabled across Mac and iPhone / iPad, device public keys, approval requests, signed receipts, and revocation epochs are exchanged strictly through your own Apple Account’s <strong>CloudKit Private Database</strong> and Apple Push Notification service (APNs), with no developer server in the middle.</p>
+      <p>Paired devices verify each other with hardware-backed P-256 signatures. When a locked Mac first needs an approved credential not yet mirrored locally, the approving device uses ephemeral key agreement for end-to-end encrypted (E2EE) backfill into the Mac’s local encrypted mirror; subsequent locked-Mac approvals send only a <strong>zero-secret signed receipt</strong> over CloudKit. Triggering Emergency Revoke from either platform invalidates active sessions, standing grants, and local mirrors across devices.</p>
+    </section>
+
+    <section class="prose-card">
+      <h2>4. Local request history</h2>
+      <p>When enabled, up to 500 recent requests are kept locally on your Mac: timestamp, self-declared caller/environment and purpose, observed direct parent process name/PID (or Credr App), approval channel, action, validated references, and outcome/exit code. Secret values, child arguments, environment values, input paths, and credential notes are excluded.</p>
+      <p>Because caller and purpose strings are intentionally retained for inspection, never place secrets in <code>--caller</code> or <code>--reason</code>. Request history can be disabled and cleared anytime; it is not synced across devices, tamper-proof, or cryptographic proof of agent identity.</p>
+    </section>
+
+    <section class="prose-card">
+      <h2>5. Imports, diagnostics, deletion, and support</h2>
+      <p>File imports read only files you explicitly select or authorize. Metadata-only diagnostics exclude secret values but may include local app paths, versions, signing identifiers, and access group names. Credr never edits <code>PATH</code> or writes Skill files automatically; your agent installs bundled documentation only at your request.</p>
+      <p>Deleting credentials may propagate via iCloud Keychain to other devices on the same Apple Account and cannot be undone by Credr. Uninstalling the app does not guarantee removal of Keychain items. Support emails you choose to send to <a href="mailto:imhccn@gmail.com">imhccn@gmail.com</a> are processed by the email provider under its own policy — never include real keys.</p>
+    </section>
+
+    <section class="prose-card">
+      <h2>6. This website</h2>
+      <p>This static bilingual website uses no analytics scripts, ad trackers, tracking cookies, or third-party font services. Language selection stays in the URL query string. The static hosting provider may process standard HTTP access logs under its own privacy policy.</p>
+    </section>
+  </div>
+</div>
+</main>
+
+<footer>
+  <span>© 2026 Credr</span>
+  <nav aria-label="Footer navigation">
+    <a href="index.html" data-localized-link="index.html"><span class="l-zh">首页</span><span class="l-en">Home</span></a>
+    <a href="download.html" data-localized-link="download.html"><span class="l-zh">获取</span><span class="l-en">Get</span></a>
+    <a href="support.html" data-localized-link="support.html"><span class="l-zh">帮助</span><span class="l-en">Support</span></a>
+    <a href="mailto:imhccn@gmail.com">imhccn@gmail.com</a>
+  </nav>
+</footer>
+</div>
+</body>
+</html>

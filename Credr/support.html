@@ -1,24 +1,234 @@
-<!doctype html><html lang="zh-Hans">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Credr 使用帮助与技术支持"><title>使用帮助 · Credr</title><link rel="stylesheet" href="style.css"><script defer src="language.js"></script></head>
-<body><a class="skip" href="#main">跳到正文 / Skip to content</a><div class="wrap">
-<header class="site-bar"><a class="wordmark" href="index.html" data-localized-link="index.html">Credr</a><nav><a href="index.html" data-localized-link="index.html">首页 / Home</a><a href="privacy.html" data-localized-link="privacy.html">隐私 / Privacy</a></nav><select data-language-select aria-label="Language / 语言"><option value="zh-Hans">简体中文</option><option value="en">English</option></select></header>
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Credr 使用帮助与技术支持：连接 Agent、双端远程审批、沙盒启动器与常见问题。">
+<title>使用帮助 · Credr</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23f7faf7'/%3E%3Cpath d='M26 12c-7 0-10 4-10 10v4c0 4-2 6-6 6 4 0 6 2 6 6v4c0 6 3 10 10 10' fill='none' stroke='%2313755c' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M38 12c7 0 10 4 10 10v4c0 4 2 6 6 6-4 0-6 2-6 6v4c0 6-3 10-10 10' fill='none' stroke='%236dc27d' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='27.5' r='5.5' fill='%230d4e40'/%3E%3Cpath d='M29.2 31.5h5.6l1.8 10.5a1.5 1.5 0 0 1-1.5 1.8h-6.2a1.5 1.5 0 0 1-1.5-1.8z' fill='%230d4e40'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script defer src="language.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文 / Skip to content</a>
+<div class="wrap">
+<header class="site-bar">
+  <a class="wordmark" href="index.html" data-localized-link="index.html">
+    <svg class="brand-icon" viewBox="0 0 64 64" aria-hidden="true">
+      <defs>
+        <linearGradient id="brace-l" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#2ca88b"/>
+          <stop offset="100%" stop-color="#0d634f"/>
+        </linearGradient>
+        <linearGradient id="brace-r" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#b2df87"/>
+          <stop offset="55%" stop-color="#359678"/>
+          <stop offset="100%" stop-color="#8ed27b"/>
+        </linearGradient>
+      </defs>
+      <rect width="64" height="64" rx="15" fill="#f7faf7"/>
+      <path d="M26.5 13c-6.8 0-9.5 3.8-9.5 9.6v3.8c0 3.6-2.1 5.6-5.8 5.6 3.7 0 5.8 2 5.8 5.6v3.8c0 5.8 2.7 9.6 9.5 9.6" fill="none" stroke="url(#brace-l)" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M37.5 13c6.8 0 9.5 3.8 9.5 9.6v3.8c0 3.6 2.1 5.6 5.8 5.6-3.7 0-5.8 2-5.8 5.6v3.8c0 5.8-2.7 9.6-9.5 9.6" fill="none" stroke="url(#brace-r)" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="32" cy="27.5" r="5.3" fill="#0d4e40"/>
+      <path d="M29.3 31.3h5.4l1.9 10.2a1.6 1.6 0 0 1-1.6 1.9h-6a1.6 1.6 0 0 1-1.6-1.9z" fill="#0d4e40"/>
+    </svg>
+    <span>Credr</span>
+  </a>
+  <nav aria-label="Main navigation">
+    <a href="index.html" data-localized-link="index.html"><span class="l-zh">首页</span><span class="l-en">Home</span></a>
+    <a href="download.html" data-localized-link="download.html"><span class="l-zh">获取</span><span class="l-en">Get</span></a>
+    <a href="support.html" data-localized-link="support.html" aria-current="page"><span class="l-zh">帮助</span><span class="l-en">Support</span></a>
+    <a href="privacy.html" data-localized-link="privacy.html"><span class="l-zh">隐私</span><span class="l-en">Privacy</span></a>
+  </nav>
+  <div class="lang-switch" role="group" aria-label="Language / 语言">
+    <button type="button" class="lang-btn" data-lang-btn="zh-Hans" aria-pressed="true">简中</button>
+    <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
 <main id="main" tabindex="-1">
-<article class="article" data-language="zh-Hans" data-title="使用帮助 · Credr"><p class="eyebrow">SUPPORT</p><h1>使用帮助</h1><p class="lede">遇到问题或有建议，请联系 <a href="mailto:imhccn@gmail.com">imhccn@gmail.com</a>。附上 macOS 版本、Credr 版本与操作步骤；请勿发送密钥值。</p>
-<h2>怎样连接 Agent？</h2><p>在 Credr 打开“连接 Agent”，复制说明并粘贴给正在使用的 Agent。Agent 按自己的 Skill 目录规则安装完整文档并检查连接。已有冲突文件应保留，不自动覆盖。移动或升级 App 后重新复制说明。</p>
-<h2>为什么查到了名字，却没有值？</h2><p>默认查询只返回名称和元数据。取用值需要 Touch ID 或系统密码。让 Agent 优先使用 run --env 交给目标程序；明确需要原始值时可用 get --stdout，注意选择接收位置。</p>
-<h2>命令为什么要求 caller 和 reason？</h2><p>每次业务操作都必须声明调用方、实际运行环境和理由，供你在取用提示与调用记录中查看。它们属于调用方自报信息，不代表经过身份认证，也不能代替系统验证。</p>
-<h2>为什么目标命令不能启动？</h2><p>Credr 使用 App Sandbox。某些程序、配置文件或目录可能无法访问。“检查本机访问”只检查元数据能力，不证明任意工具都能运行。请分享不含密钥的静态错误和诊断，不要通过关闭沙盒解决。</p>
-<h2>可以读取“密码”里的所有密码吗？</h2><p>不可以。Credr 只管理你添加到它的 Keychain 共享组的凭据，不自动导入其他应用或 Apple“密码”的记录。</p>
-<h2>iCloud 同步怎样开启？</h2><p>在参与同步的设备使用同一 Apple 账户，并开启“密码与钥匙串”。Credr 不能验证每条凭据的远端到达时间。当前产品是 Mac 应用，工程里的 iOS 宿主仅用于共享层测试。</p>
-<h2>怎样删除数据？</h2><p>在 App 里明确删除凭据；操作可能同步传播到其他设备，且无法由 Credr 撤销。本机调用记录可以在“调用记录”中关闭并清空。卸载 App 不等于删除所有 Keychain 凭据。</p>
-<h2>怎样提供诊断？</h2><p>“设置 → 关于 → 诊断”可以复制不读取值的访问诊断。诊断可能含 App 路径、签名和访问组；分享前检查。请勿附带真实凭据、环境变量或含令牌的命令输出。</p>
-</article>
-<article class="article" data-language="en" data-title="Support · Credr" hidden><p class="eyebrow">SUPPORT</p><h1>Help with Credr</h1><p class="lede">Contact <a href="mailto:imhccn@gmail.com">imhccn@gmail.com</a> with your macOS version, Credr version and reproduction steps. Never send credential values.</p>
-<h2>Connect an agent</h2><p>Open Connect Agent, copy instructions and paste them into your agent. It installs the entire Skill directory using its own conventions and checks access. Preserve conflicting files. Repeat after moving or upgrading the app.</p>
-<h2>Names without values</h2><p>Queries return metadata by default. Releasing values requires Touch ID or your system password. Prefer run --env for delivery to an intended tool. Use get --stdout only when raw access is explicitly requested.</p>
-<h2>Caller and reason</h2><p>Every operational command declares its caller, environment and purpose. These are self-reported information for prompts/history, not authenticated identity or substitutes for system verification.</p>
-<h2>Command compatibility</h2><p>App Sandbox can restrict executables, configuration files and directories. A metadata probe does not prove that every tool works. Share static errors and sanitized diagnostics; keep sandboxing enabled.</p>
-<h2>Storage and sync</h2><p>Credr only manages records added to its own Keychain group. It does not browse Apple Passwords. Apple manages iCloud Keychain synchronization according to your device settings. Credr cannot verify per-entry remote completion. This is a Mac app; the iOS target in the project is a test host.</p>
-<h2>Delete data and share diagnostics</h2><p>Deleting a credential may propagate to other devices and cannot be undone in Credr. Turn off or clear local history in Request History. Uninstalling is not a guarantee of Keychain deletion. Settings can copy metadata-only diagnostics; inspect local paths and signing facts before sharing. The current app interface is in Simplified Chinese.</p>
-</article></main>
-<footer><span>© 2026 Credr</span><nav><a href="privacy.html" data-localized-link="privacy.html">Privacy</a><a href="mailto:imhccn@gmail.com">Contact</a></nav></footer></div></body></html>
+<div data-language="zh-Hans" data-title="使用帮助 · Credr">
+  <section class="page-hero">
+    <p class="eyebrow">SUPPORT</p>
+    <h1>使用帮助与支持。</h1>
+    <p class="lede">遇到问题或有建议，请发送邮件至 <a href="mailto:imhccn@gmail.com">imhccn@gmail.com</a>，附上 macOS / iOS 版本、Credr 版本与复现步骤；<strong>请勿在邮件中附带任何真实密钥值或含令牌的日志。</strong></p>
+  </section>
+
+  <div class="quick-grid">
+    <article class="quick-card">
+      <p class="eyebrow">STEP 01</p>
+      <h3>连接 Agent</h3>
+      <p>在 Mac 端打开“连接 Agent”，复制说明并粘贴给你的 Agent。Agent 会按自身目录规范安装随包 Skill（保留冲突文件），移动或升级 App 后请重新复制一次。</p>
+    </article>
+    <article class="quick-card">
+      <p class="eyebrow">STEP 02</p>
+      <h3>优先经启动器交付</h3>
+      <p>随包启动器 <code>credr-launch</code> 在沙盒外启动目标命令（推荐用于 <code>gh</code> 等工具）；<code>run --env</code> 用于沙盒兼容命令，<code>get --stdout</code> 仅在明确需要原始输出时使用。</p>
+    </article>
+    <article class="quick-card">
+      <p class="eyebrow">STEP 03</p>
+      <h3>配对 iPhone / iPad</h3>
+      <p>在同一 Apple 账户且开启 iCloud 驱动的设备上完成设备配对与通知授权，即可在 Mac 锁屏或离席时用 Face ID / Touch ID 远程审批。</p>
+    </article>
+  </div>
+
+  <div class="faq-list" aria-label="常见问题">
+    <details class="faq-item" open>
+      <summary>为什么查到了凭据名字，却没有返回密钥值？</summary>
+      <div class="faq-body">
+        <p>默认列表与搜索只返回引用名、显示名称、分组与类型等元数据。真正读取、复制或交付密钥值前，必须先通过 Touch ID、系统密码，或由已配对的 iPhone / iPad 完成远程生物识别签名放行。</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>每次命令为什么都要求填写 caller 和 reason？</summary>
+      <div class="faq-body">
+        <p>每次业务 CLI 调用都必须声明调用方（<code>--caller</code>）与用途理由（<code>--reason</code>），以便你在审批提示与调用记录中核对来由。它们属于调用方自报标签，不代表受认证身份，也不能替代系统验证；请勿在其中填写任何密钥或私密参数。</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>为什么某些目标命令在 run --env 下无法访问配置或网络？</summary>
+      <div class="faq-body">
+        <p>Credr 主程序启用 App Sandbox，直接子进程会受沙盒权限限制。“检查本机访问”仅探测元数据能力，不代表任意外部工具都能在沙盒内运行。请优先改用随包沙盒外启动器 <code>credr-launch</code>，切勿通过关闭应用沙盒排障。</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>受批会话（--session）与值守授权（--grant）有什么区别？</summary>
+      <div class="faq-body">
+        <p>受批会话为当次获批的凭据集合开启有时限的短期复用窗口（适合多步构建与评测）；值守授权需显式首签，严格绑定目标可执行文件的 SHA-256 摘要、凭据范围、调用配额与到期时间（适合固定脚本定时任务）。两者在凭据轮换、脚本变动或点击“紧急熔断”时均立即失效。</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Credr 可以读取 Apple“密码”应用里的所有密码吗？</summary>
+      <div class="faq-body">
+        <p>不可以。Credr 只管理你主动添加到其专属 Keychain 共享组的凭据，不会读取、扫描或自动导入 Apple“密码”或其他应用的私有钥匙串条目。</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>iCloud 钥匙串同步与远程审批分别需要什么条件？</summary>
+      <div class="faq-body">
+        <p>凭据同步需要各设备登录同一 Apple 账户并开启“密码与钥匙串”（同步进度由 Apple 系统管理，Credr 无法确认单条远端到达时间）。跨设备远程审批则通过同一账户下的 CloudKit 私有数据库与推送通知工作，可在 Mac 与 iOS / iPadOS 设置中随时查看配对设备或一键熔断。</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>怎样安全删除数据或导出排障诊断？</summary>
+      <div class="faq-body">
+        <p>在应用内删除凭据可能通过 iCloud 钥匙串同步传播到其他设备，且无法由 Credr 撤销；卸载应用本身不等于清空钥匙串记录。本机调用记录可在“调用记录”页关闭并清空。</p>
+        <p>在“设置 → 关于 → 诊断”可复制不含密钥值的元数据诊断。诊断可能包含本机应用路径、版本号、签名与访问组标识，发送邮件前请先行检查。</p>
+      </div>
+    </details>
+  </div>
+
+  <div class="status-banner" style="margin-top:24px">
+    <div>
+      <strong>需要人工协助？</strong>
+      <p>应用界面支持简体中文、繁體中文、English、日本語、한국어、Deutsch、Français、Español 共 8 种语言。欢迎来信反馈问题。</p>
+    </div>
+    <a class="cta" href="mailto:imhccn@gmail.com">发送邮件至 imhccn@gmail.com</a>
+  </div>
+</div>
+
+<div data-language="en" data-title="Support · Credr" hidden>
+  <section class="page-hero">
+    <p class="eyebrow">SUPPORT</p>
+    <h1>Help &amp; troubleshooting.</h1>
+    <p class="lede">Questions or feedback? Email <a href="mailto:imhccn@gmail.com">imhccn@gmail.com</a> with your macOS / iOS version, Credr version, and steps to reproduce. <strong>Never send secret values or logs containing tokens.</strong></p>
+  </section>
+
+  <div class="quick-grid">
+    <article class="quick-card">
+      <p class="eyebrow">STEP 01</p>
+      <h3>Connect an Agent</h3>
+      <p>Open Connect Agent on Mac, copy the prompt, and paste it into your agent. It installs the bundled Skill directory while preserving conflicting files. Re-copy after moving or updating the app.</p>
+    </article>
+    <article class="quick-card">
+      <p class="eyebrow">STEP 02</p>
+      <h3>Prefer Bundled Launcher</h3>
+      <p>Use <code>credr-launch</code> to start tools like <code>gh</code> outside the App Sandbox; keep <code>run --env</code> for sandbox-compatible commands and <code>get --stdout</code> only when raw output is explicitly needed.</p>
+    </article>
+    <article class="quick-card">
+      <p class="eyebrow">STEP 03</p>
+      <h3>Pair iPhone or iPad</h3>
+      <p>Enroll devices signed in to the same Apple Account with iCloud and notifications enabled to approve locked-Mac requests remotely with Face ID or Touch ID.</p>
+    </article>
+  </div>
+
+  <div class="faq-list" aria-label="Frequently asked questions">
+    <details class="faq-item" open>
+      <summary>Why do queries return names without secret values?</summary>
+      <div class="faq-body">
+        <p>Listing and search return only references, display names, groups, and metadata by default. Releasing any value requires Touch ID, your system password, or a signed biometric approval from a paired iPhone or iPad.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Why are --caller and --reason required on every command?</summary>
+      <div class="faq-body">
+        <p>Operational CLI commands must declare a caller (<code>--caller</code>) and purpose (<code>--reason</code>) so you can inspect context in approval prompts and local history. These fields are self-reported labels — not authenticated identity — and must never contain secret values.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Why does a target tool fail under run --env?</summary>
+      <div class="faq-body">
+        <p>Credr runs inside the macOS App Sandbox, which restricts certain binaries, dotfiles, and directories. Metadata probes do not prove arbitrary tool compatibility. Switch to the bundled <code>credr-launch</code> helper rather than disabling sandboxing.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>How do session windows (--session) differ from standing grants (--grant)?</summary>
+      <div class="faq-body">
+        <p>Session windows open a short time-bounded reuse window for an approved credential set during multi-step tasks. Standing grants require explicit first-time consent and pin the target executable’s SHA-256 digest, credential set, use quota, and expiry. Both fail closed immediately if a secret changes, the binary changes, or Emergency Revoke is triggered.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Can Credr read all passwords stored in Apple Passwords?</summary>
+      <div class="faq-body">
+        <p>No. Credr accesses only records explicitly added to its own isolated Keychain group. It never browses or imports entries from Apple Passwords or other apps.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>How do iCloud Keychain sync and remote approval work together?</summary>
+      <div class="faq-body">
+        <p>Credential sync relies on Apple’s iCloud Keychain (“Passwords &amp; Keychain”) on devices sharing an Apple Account; Credr cannot confirm per-item sync arrival times. Remote approval uses your account’s CloudKit Private Database and APNs notifications between paired Mac and iOS / iPadOS devices.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>How do I delete data or share sanitized diagnostics?</summary>
+      <div class="faq-body">
+        <p>Deleting a credential in Credr may propagate across iCloud Keychain and cannot be undone by Credr; uninstalling the app does not guarantee Keychain removal. Turn off or clear request logs anytime in Request History.</p>
+        <p>Use Settings → About → Diagnostics to copy metadata-only diagnostics. Review local app paths, versions, and signing identifiers before emailing.</p>
+      </div>
+    </details>
+  </div>
+
+  <div class="status-banner" style="margin-top:24px">
+    <div>
+      <strong>Need direct assistance?</strong>
+      <p>The app interface natively supports 8 languages: Simplified Chinese, Traditional Chinese, English, Japanese, Korean, German, French, and Spanish.</p>
+    </div>
+    <a class="cta" href="mailto:imhccn@gmail.com">Email imhccn@gmail.com</a>
+  </div>
+</div>
+</main>
+
+<footer>
+  <span>© 2026 Credr</span>
+  <nav aria-label="Footer navigation">
+    <a href="index.html" data-localized-link="index.html"><span class="l-zh">首页</span><span class="l-en">Home</span></a>
+    <a href="download.html" data-localized-link="download.html"><span class="l-zh">获取</span><span class="l-en">Get</span></a>
+    <a href="privacy.html" data-localized-link="privacy.html"><span class="l-zh">隐私</span><span class="l-en">Privacy</span></a>
+    <a href="mailto:imhccn@gmail.com">imhccn@gmail.com</a>
+  </nav>
+</footer>
+</div>
+</body>
+</html>
