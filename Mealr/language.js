@@ -11,9 +11,20 @@
     if (lower.startsWith('en')) return 'en';
     return null;
   }
+  function fragment() {
+    try { return decodeURIComponent(location.hash.slice(1)); }
+    catch { return ''; }
+  }
+  function sectionFragment() {
+    const id = fragment();
+    const match = /^(how|trends|chart|faq|offline|p\d+|s\d+)-(zh-Hans|zh-Hant|zh-HK|ja|en)$/.exec(id);
+    return match && document.getElementById(id) ? match : null;
+  }
   function hashLanguage() {
-    try { return normalize(decodeURIComponent(location.hash.slice(1))); }
-    catch { return null; }
+    const section = sectionFragment();
+    if (section) return section[2];
+    const id = fragment();
+    return /^(zh|ja|en)(-[a-z]+)*$/i.test(id) ? normalize(id) : null;
   }
   function fromURL() {
     return normalize(new URL(location.href).searchParams.get('lang')) || hashLanguage();
@@ -43,20 +54,29 @@
       link.href = `${link.dataset.localizedLink}?lang=${encodeURIComponent(active)}`;
     });
     const select = document.querySelector('#language-select');
-    if (select) select.value = active;
-    if (updateURL) {
-      const url = new URL(location.href);
-      url.searchParams.set('lang', active);
-      if (hashLanguage()) url.hash = '';
-      else if (/^#(how|trends|faq)-/.test(url.hash)) url.hash = url.hash.replace(/-(zh-Hans|zh-Hant|zh-HK|ja|en)$/, `-${active}`);
-      history.replaceState(null, '', url);
+    if (select) {
+      select.value = active;
+      const label = document.querySelector('[data-language-label]');
+      if (label && select.selectedOptions[0]) label.textContent = select.selectedOptions[0].textContent;
     }
+    const url = new URL(location.href);
+    const section = sectionFragment();
+    const target = section && document.getElementById(`${section[1]}-${active}`);
+    if (updateURL) {
+      url.searchParams.set('lang', active);
+      if (!section && hashLanguage()) url.hash = '';
+    }
+    // Explicit ?lang= wins; keep a conflicting section anchor in its visible panel.
+    if (target) url.hash = target.id;
+    if (url.href !== location.href) history.replaceState(null, '', url);
     document.documentElement.classList.add('js');
     document.dispatchEvent(new CustomEvent('mealr:language', { detail: active }));
+    // The browser may have tried to scroll while this panel was still hidden.
+    if (target) target.scrollIntoView();
   }
   document.querySelectorAll('[data-set-language]').forEach(button => button.addEventListener('click', () => showLanguage(button.dataset.setLanguage, true)));
   document.querySelector('#language-select')?.addEventListener('change', event => showLanguage(event.target.value, true));
-  window.addEventListener('hashchange', () => { const language = hashLanguage(); if (language) showLanguage(language); });
+  window.addEventListener('hashchange', () => showLanguage(fromURL() || browserLanguage()));
   window.addEventListener('popstate', () => showLanguage(fromURL() || browserLanguage()));
   showLanguage(fromURL() || browserLanguage());
 })();

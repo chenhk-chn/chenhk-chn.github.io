@@ -11,15 +11,45 @@
   }
   document.addEventListener('mealr:language', event => update(event.detail));
   update(document.documentElement.lang);
-  document.querySelectorAll('[data-view]').forEach(button => button.addEventListener('click', () => {
-    const panel = button.closest('[data-language]');
-    const mode = button.dataset.view;
-    const copy = window.MEALR_COPY[panel.dataset.language];
-    panel.querySelectorAll('[data-view]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-    const image = panel.querySelector('.trend-image');
-    image.src = `assets/home/trends-${mode}-light-framed.webp`;
-    image.alt = `${copy.tabs[mode === 'energy' ? 0 : 1]} · ${copy.shot}`;
-  }));
+
+  function setTrendView(panel, requestedMode, toggleIfSame = true) {
+    if (!panel) return;
+    const stage = panel.querySelector('.trend-stage');
+    if (!stage) return;
+    const current = stage.dataset.activeView || 'energy';
+    const next = toggleIfSame && requestedMode === current
+      ? (current === 'energy' ? 'balance' : 'energy')
+      : requestedMode;
+    stage.dataset.activeView = next;
+    panel.querySelectorAll('[data-view]').forEach(item => {
+      item.setAttribute('aria-pressed', String(item.dataset.view === next));
+    });
+    stage.querySelectorAll('[data-trend-shot]').forEach(shot => {
+      shot.hidden = shot.dataset.trendShot !== next;
+    });
+  }
+
+  function warmTrendShots(language) {
+    const panel = document.querySelector(`[data-language="${language}"]`);
+    panel?.querySelectorAll('.trend-shot img').forEach(img => {
+      img.decode?.().catch(() => {});
+    });
+  }
+
+  document.addEventListener('mealr:language', event => warmTrendShots(event.detail));
+  warmTrendShots(document.documentElement.lang);
+
+  document.querySelectorAll('[data-view]').forEach(button => {
+    button.addEventListener('click', () => {
+      setTrendView(button.closest('[data-language]'), button.dataset.view, true);
+    });
+  });
+
+  document.querySelectorAll('[data-screen-view]').forEach(button => {
+    button.addEventListener('click', () => {
+      setTrendView(button.closest('[data-language]'), button.dataset.screenView, true);
+    });
+  });
 })();
 
 // A small arrival, never a prerequisite for reading. No scroll locking or hidden content.
@@ -32,29 +62,33 @@
       observer.unobserve(entry.target);
       if (reduced.matches) continue;
       entry.target.animate([
-        { opacity: 0.82, transform: 'translateY(12px)' },
+        { opacity: 0.84, transform: 'translateY(10px)' },
         { opacity: 1, transform: 'translateY(0)' }
       ], { duration: 420, easing: 'cubic-bezier(.2,.7,.2,1)' });
     }
   }, { threshold: .12 });
-  document.querySelectorAll('.hero-copy, .screen-figure, .section-intro, .how-layout, .section-copy, .privacy-layout, .faq-list, .friends-heading').forEach(el => observer.observe(el));
+  document.querySelectorAll('.hero-copy, .screen-figure, .section-intro, .how-layout, .section-copy, .privacy-intro, .privacy-cards, .faq-list, .friends-heading').forEach(el => observer.observe(el));
   reduced.addEventListener('change', () => {
     if (reduced.matches) document.getAnimations().forEach(animation => animation.finish());
   });
 })();
 
-// One deployment setting controls every App Store entry. Empty stays visibly unavailable.
+// One deployment setting controls every App Store entry. Empty or untrusted falls back to disabled buttons.
 (() => {
   const candidate = window.MEALR_CONFIG?.appStoreURL;
   let destination = null;
   try {
     const url = new URL(candidate);
     if (url.protocol === 'https:' && url.hostname === 'apps.apple.com' && !url.username && !url.password) destination = url.href;
-  } catch { /* Empty or invalid configuration: keep the native disabled buttons. */ }
-  if (!destination) return;
+  } catch { /* Empty or invalid configuration: fall back to native disabled buttons. */ }
   document.querySelectorAll('[data-store-link]').forEach(link => {
-    link.href = destination;
-    link.hidden = false;
+    if (destination) {
+      link.href = destination;
+      link.hidden = false;
+    } else {
+      link.removeAttribute('href');
+      link.hidden = true;
+    }
   });
-  document.querySelectorAll('[data-store-placeholder], [data-store-status]').forEach(element => { element.hidden = true; });
+  document.querySelectorAll('[data-store-placeholder]').forEach(element => { element.hidden = Boolean(destination); });
 })();

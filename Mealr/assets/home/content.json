@@ -31,8 +31,8 @@
         "照片与记录保存在手机里，慢慢积成一本属于你的饮食日记。"
       ]
     ],
-    "today": "今天的三餐\n一页记下",
-    "todaybody": "把当天餐食与摄入热量放在一起看。授权连接 Apple 健康后，还能结合消耗数据，了解今天的热量差。",
+    "today": "先看清菜品\n再记入今天",
+    "todaybody": "识别完成后先核对菜品、份量与估算热量，按实际调整再保存。授权连接 Apple 健康后，还能结合消耗数据查看当天的热量差。",
     "trend": "翻过一页\n看见日常",
     "trendbody": "在日历里找回某天的三餐，在趋势中看看最近的变化。一餐一饭，慢慢记出自己的饮食节奏。",
     "tabs": [
@@ -40,7 +40,21 @@
       "每日差值"
     ],
     "privacy": "属于你的三餐\n由你留存",
-    "privacybody": "餐食记录保存在本机；会员有效时自动私人 iCloud 同步，到期暂停但保留本机。云端识别会发送照片与文字；可另行同意分享新餐食样本用于模型改进。Apple 健康历史不进入这两条上传链路。",
+    "privacybody": "餐食记录保存在本机；开通任一付费项目后自动开启私人 iCloud 同步（订阅到期暂停同步，买断长期有效，本机记录始终保留）。云端识别会发送照片与文字；可另行同意分享新餐食样本用于模型改进。Apple 健康历史不进入这两条上传链路。",
+    "privacycards": [
+      [
+        "本机优先与私人同步",
+        "照片与餐食默认保存在 iPhone 本地；付费权益有效时通过你的私人 iCloud 数据库自动同步。"
+      ],
+      [
+        "云端与本地由你决定",
+        "可在设置中随时切换云端或本地离线模型；新餐食样本分享单独征求同意，随时可撤回。"
+      ],
+      [
+        "Apple 健康只读不上传",
+        "授权读取的膳食、活动与静息能量仅在本机计算热量差，绝不上传至识别服务或样本库。"
+      ]
+    ],
     "privacyLink": "了解记录如何保存",
     "faq": "你可能想知道",
     "qas": [
@@ -83,7 +97,7 @@
     "offlinepoints": [
       [
         "本地识别，独立分享",
-        "本地识别不发送照片或文字给云端 AI。会员私人 iCloud 同步及已同意的模型改进计划仍可能分别上传照片。"
+        "本地识别不发送照片或文字给云端 AI。付费权益的私人 iCloud 同步及已同意的模型改进计划仍可能分别上传照片。"
       ],
       [
         "按你的方式记录",
@@ -92,7 +106,6 @@
     ],
     "offlinenote": "本地模型首次使用需要加载，运行时可能增加耗电和发热；请以 App 内的设备与模型状态为准。",
     "download": "App Store 下载",
-    "coming": "即将上线",
     "homedesc": "作品之外，也有日常"
   },
   "en": {
@@ -127,8 +140,8 @@
         "Photos and records stay on your phone, gradually becoming a diary of your everyday meals."
       ]
     ],
-    "today": "Today’s meals,\non one page",
-    "todaybody": "See your meals and calorie intake together. With your permission, Apple Health adds energy burned so you can see the day’s calorie balance.",
+    "today": "Review the dishes,\nsave to today",
+    "todaybody": "Check recognized dishes, portions, and estimated calories—adjust anything before saving. With permission, Apple Health adds energy burned so you can see the day’s calorie balance.",
     "trend": "Turn a page.\nSee a pattern.",
     "trendbody": "Find a past meal in your calendar or look at changes over time. The more days you record, the more familiar your eating habits become.",
     "tabs": [
@@ -136,7 +149,21 @@
       "Daily balance"
     ],
     "privacy": "Your meals.\nYour memories.",
-    "privacybody": "Meals are stored locally, with automatic private iCloud sync during premium membership. Expiry pauses sync, not local access. Cloud analysis sends photos and notes; separately, you can consent to sharing new meal samples for model improvement. Neither upload path includes Apple Health history.",
+    "privacybody": "Meals stay on your device, with automatic private iCloud sync when any paid option is active (subscription expiry pauses sync while lifetime access stays active; local records always remain). Cloud analysis sends photos and notes; separately, you can opt in to share new meal samples for model improvement. Neither upload path includes Apple Health history.",
+    "privacycards": [
+      [
+        "Local-first, private sync",
+        "Photos and meals live on your iPhone first, syncing through your private iCloud database whenever a paid option is active."
+      ],
+      [
+        "Cloud or on-device, your choice",
+        "Switch between cloud and offline on-device recognition anytime. Model-improvement sample sharing is a separate opt-in."
+      ],
+      [
+        "Apple Health stays on device",
+        "Authorized dietary, active, and resting energy are read locally to calculate balance—never uploaded to recognition servers."
+      ]
+    ],
     "privacyLink": "See how your records are stored",
     "faq": "A few answers",
     "qas": [
@@ -179,7 +206,7 @@
     "offlinepoints": [
       [
         "Local recognition, separate sharing",
-        "Local recognition does not send photos or notes to cloud AI. Premium private iCloud sync and separately consented model improvement may still upload photos."
+        "Local recognition does not send photos or notes to cloud AI. Paid private iCloud sync and separately consented model improvement may still upload photos."
       ],
       [
         "Record your way",
@@ -188,7 +215,6 @@
     ],
     "offlinenote": "The on-device model loads before its first use and may increase battery use and device temperature. Availability depends on the device and model status shown in the app.",
     "download": "Download on the App Store",
-    "coming": "Coming soon",
     "homedesc": "Projects and the days between them"
   },
   "ja": {
@@ -223,8 +249,8 @@
         "写真と記録は iPhone に保存。一食ずつ、自分だけの食事日記ができていきます。"
       ]
     ],
-    "today": "今日の食事を\n一つのページに",
-    "todaybody": "その日の食事と摂取カロリーをまとめて確認。許可して Apple ヘルスケアと連携すると、消費エネルギーやカロリー収支も見られます。",
+    "today": "料理を確かめて、\n今日の一頁へ",
+    "todaybody": "認識された料理・量・推定カロリーを確認し、実際の食事に合わせて調整してから保存。許可して Apple ヘルスケアと連携すると、消費エネルギーやその日のカロリー収支もわかります。",
     "trend": "ページをめくり、\n日々を振り返る",
     "trendbody": "カレンダーであの日の食事を探したり、グラフで最近の変化を見たり。一食ずつの記録から、自分の食生活が見えてきます。",
     "tabs": [
@@ -232,7 +258,21 @@
       "日ごとの収支"
     ],
     "privacy": "大切な食事の記録を\n自分の手元に",
-    "privacybody": "食事は端末に保存され、メンバーシップ中はプライベート iCloud 同期が自動で動作します。終了後は同期を停止し、端末の記録は保持します。クラウド分析は写真とメモを送信します。新たな食事サンプルのモデル改善への共有は別途同意できます。どちらのアップロードにも Apple ヘルスケア履歴は含めません。",
+    "privacybody": "食事は端末に保存され、いずれかの有料プランが有効な間はプライベート iCloud 同期が自動で動作します（サブスクリプション終了時は同期のみ停止し買い切りは継続、端末の記録は常に保持）。クラウド分析は写真とメモを送信し、新しい食事サンプルの共有は別途同意できます。いずれの送信にも Apple ヘルスケア履歴は含まれません。",
+    "privacycards": [
+      [
+        "端末優先とプライベート同期",
+        "写真と記録はまず iPhone 内に保存。有料プラン有効時はご自身のプライベート iCloud で自動同期します。"
+      ],
+      [
+        "クラウドも端末内も選択自在",
+        "設定からクラウド認識とオフライン端末内モデルをいつでも切り替え可能。モデル改善への共有は別同意です。"
+      ],
+      [
+        "ヘルスケアは端末内のみ",
+        "許可した食事・活動・安静時エネルギーは端末内での収支計算のみに使われ、外部サーバーへ送信されません。"
+      ]
+    ],
     "privacyLink": "記録の保存について",
     "faq": "よくある質問",
     "qas": [
@@ -275,7 +315,7 @@
     "offlinepoints": [
       [
         "端末内認識と共有は別設定",
-        "端末内認識では写真やメモをクラウド AI に送りません。ただし、メンバーのプライベート iCloud 同期と別途同意したモデル改善では写真を送信する場合があります。"
+        "端末内認識では写真やメモをクラウド AI に送りません。ただし、有料プランのプライベート iCloud 同期と別途同意したモデル改善では写真を送信する場合があります。"
       ],
       [
         "記録の方法を選ぶ",
@@ -284,7 +324,6 @@
     ],
     "offlinenote": "端末内モデルは初回の認識前に読み込みが必要です。電池の消費や発熱が増える場合があります。利用可否は App 内の端末・モデルの状態をご確認ください。",
     "download": "App Store からダウンロード",
-    "coming": "近日公開",
     "homedesc": "ほかの作品と、日々のこと"
   },
   "zh-Hant": {
@@ -319,8 +358,8 @@
         "照片與記錄儲存在手機裡，慢慢累積成一本屬於你的飲食日記。"
       ]
     ],
-    "today": "今天的三餐\n一頁記下",
-    "todaybody": "一起查看當天餐食與攝取熱量。授權連接 Apple 健康後，還能結合消耗資料，了解今天的熱量差。",
+    "today": "先看清菜色\n再記入今天",
+    "todaybody": "辨識完成後先核對菜色、份量與估算熱量，依實際情況調整再儲存。授權連接 Apple 健康後，還能結合消耗資料查看當天的熱量差。",
     "trend": "翻過一頁\n看見日常",
     "trendbody": "在日曆裡找回某天的三餐，在趨勢中看看最近的變化。一餐一飯，慢慢記出自己的飲食節奏。",
     "tabs": [
@@ -328,7 +367,21 @@
       "每日熱量差"
     ],
     "privacy": "屬於你的三餐\n由你留存",
-    "privacybody": "餐食記錄儲存在本機；會員有效時自動私人 iCloud 同步，到期暫停但保留本機。雲端辨識會傳送照片與文字；可另行同意分享新餐食樣本用於模型改善。Apple 健康歷史不進入這兩條上傳流程。",
+    "privacybody": "餐食記錄儲存在本機；開通任一付費項目後自動開啟私人 iCloud 同步（訂閱到期暫停同步，買斷長期有效，本機記錄始終保留）。雲端辨識會傳送照片與文字；可另行同意分享新餐食樣本用於模型改善。Apple 健康歷史不進入這兩條上傳流程。",
+    "privacycards": [
+      [
+        "本機優先與私人同步",
+        "照片與餐食預設儲存在 iPhone 本機；付費權益有效時透過你的私人 iCloud 資料庫自動同步。"
+      ],
+      [
+        "雲端與本機由你決定",
+        "可在設定中隨時切換雲端或本機離線模型；新餐食樣本分享單獨徵求同意，隨時可撤回。"
+      ],
+      [
+        "Apple 健康唯讀不上傳",
+        "授權讀取的飲食、活動與靜態能量僅在本機計算熱量差，絕不上傳至辨識服務或樣本庫。"
+      ]
+    ],
     "privacyLink": "了解記錄如何儲存",
     "faq": "你可能想知道",
     "qas": [
@@ -371,7 +424,7 @@
     "offlinepoints": [
       [
         "本機辨識，分享另選",
-        "本機辨識不將照片或文字傳送給雲端 AI。會員私人 iCloud 同步及已同意的模型改善計畫仍可能分別上傳照片。"
+        "本機辨識不將照片或文字傳送給雲端 AI。付費權益的私人 iCloud 同步及已同意的模型改善計畫仍可能分別上傳照片。"
       ],
       [
         "依你的方式記錄",
@@ -380,7 +433,6 @@
     ],
     "offlinenote": "本機模型首次使用需要載入，執行時可能增加耗電和發熱；請以 App 內的裝置與模型狀態為準。",
     "download": "在 App Store 下載",
-    "coming": "即將推出",
     "homedesc": "作品之外，也有日常"
   },
   "zh-HK": {
@@ -415,8 +467,8 @@
         "相片與記錄儲存在手機裏，慢慢累積成一本屬於你的飲食日記。"
       ]
     ],
-    "today": "今天的三餐\n一頁記下",
-    "todaybody": "一起查看當天餐食與攝取熱量。授權連接 Apple 健康後，還能結合消耗資料，了解今天的熱量差。",
+    "today": "先看清菜色\n再記入今天",
+    "todaybody": "辨識完成後先核對菜色、份量與估算熱量，按實際情況調整再儲存。授權連接 Apple 健康後，還能結合消耗資料查看當天的熱量差。",
     "trend": "翻過一頁\n看見日常",
     "trendbody": "在日曆裏找回某天的三餐，在趨勢中看看最近的變化。一餐一飯，慢慢記出自己的飲食節奏。",
     "tabs": [
@@ -424,7 +476,21 @@
       "每日熱量差"
     ],
     "privacy": "屬於你的三餐\n由你留存",
-    "privacybody": "餐食記錄儲存在本機；會員有效時自動私人 iCloud 同步，到期暫停但保留本機。雲端辨認會傳送相片及文字；可另行同意分享新餐食樣本用於模型改善。Apple 健康歷史不進入這兩條上傳流程。",
+    "privacybody": "餐食記錄儲存在本機；開通任一付費項目後自動開啟私人 iCloud 同步（訂閱到期暫停同步，買斷長期有效，本機記錄始終保留）。雲端辨認會傳送相片及文字；可另行同意分享新餐食樣本用於模型改善。Apple 健康歷史不進入這兩條上傳流程。",
+    "privacycards": [
+      [
+        "本機優先與私人同步",
+        "相片與餐食預設儲存在 iPhone 本機；付費權益有效時透過你的私人 iCloud 資料庫自動同步。"
+      ],
+      [
+        "雲端與本機由你決定",
+        "可在設定中隨時切換雲端或本機離線模型；新餐食樣本分享單獨徵求同意，隨時可撤回。"
+      ],
+      [
+        "Apple 健康唯讀不上傳",
+        "授權讀取的飲食、活動與靜態能量僅在本機計算熱量差，絕不上傳至辨認服務或樣本庫。"
+      ]
+    ],
     "privacyLink": "了解記錄如何儲存",
     "faq": "你可能想知道",
     "qas": [
@@ -467,7 +533,7 @@
     "offlinepoints": [
       [
         "本機辨認，分享另選",
-        "本機辨認不將相片或文字傳送給雲端 AI。會員私人 iCloud 同步及已同意的模型改善計劃仍可能分別上傳相片。"
+        "本機辨認不將相片或文字傳送給雲端 AI。付費權益的私人 iCloud 同步及已同意的模型改善計劃仍可能分別上傳相片。"
       ],
       [
         "按你的方式記錄",
@@ -476,7 +542,6 @@
     ],
     "offlinenote": "本機模型首次使用需要載入，運行時可能增加耗電和發熱；請以 App 內的裝置與模型狀態為準。",
     "download": "在 App Store 下載",
-    "coming": "即將推出",
     "homedesc": "作品之外，也有日常"
   }
 }

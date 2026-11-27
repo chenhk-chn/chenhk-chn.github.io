@@ -1,5 +1,4 @@
-// After App Store release, set this one URL; every download entry uses it.
-// Example: https://apps.apple.com/app/id6802650955
+// Live App Store URL; every download entry uses it.
 window.MEALR_CONFIG = Object.freeze({
-  appStoreURL: ""
+  appStoreURL: "https://apps.apple.com/app/id6802650955"
 });
